@@ -500,6 +500,13 @@ If you have calibration data, application case studies, or corrected specificati
 | 237 | [Reading Three Contours and One Curve: Interpreting Coupled XTDIC and Infrared Output](articles/xtdic-infrared-coupled-output-reading.md#english-version) | Displacement contour, principal strain, thermal field, characteristic events, four misreadings |
 | 238 | [From Speckle to Delivery: A Seven-Stage Workflow for Coupled XTDIC and Infrared Testing](articles/xtdic-infrared-coupled-workflow-checklist.md#english-version) | Seven-stage workflow, inorganic speckle, soaking, synchronised acquisition, delivery checklist |
 | 239 | [When Is the Coupled System Worth It: Method Comparison and the Place of XTDIC](articles/xtdic-infrared-coupled-method-selection.md#english-version) | Five method classes, capability matrix, three demand types, when the setup is excessive |
+| 240 | [Why Battery Charge-Discharge Deformation Needs the Process, Not Just the Result](articles/xtdic-battery-charge-discharge-dynamic-full-field-overview.md#english-version) | Full-field dynamic deformation, two bulge centres, residual displacement, cross-check with blue-light scanning |
+| 241 | [What Does Cell Swelling Measurement Require: XTDIC-12M Acquisition Chain and Output List](articles/xtdic-battery-swelling-measurement-configuration.md#english-version) | Acquisition chain, speckle and reference frame, sync, three output types, configuration gaps |
+| 242 | [How Two Bulge Centres Grow from Onset to Merging: Reading Z-Displacement Maps over Time](articles/xtdic-battery-two-bulge-centres-cloudmap-evolution.md#english-version) | Four charging stages, independent centres, spreading, merging, 3D global map, common misreadings |
+| 243 | [What Do 0.143 mm and the Curve That Never Returns to Zero Say?](articles/xtdic-battery-peak-displacement-residual-curve-reading.md#english-version) | Peak displacement reading, feature-point curve phases, residual bulging, numerical scope |
+| 244 | [From Speckle to Cross-Check: Five Stages of a Joint Charge-Discharge Test](articles/xtdic-battery-charge-discharge-workflow-five-stages.md#english-version) | Five work stages with criteria, failure signals, archive items, deliverables |
+| 245 | [What Conclusions Dynamic DIC Data Cannot Give: Residual, Life and Safety Boundaries](articles/xtdic-battery-dynamic-data-boundaries-and-misreadings.md#english-version) | Evidence boundary, no safety verdict, no life prediction, misreadings, correct cross-check use |
+| 246 | [When Is XTDIC Dynamic Full-Field Measurement Worth It, and When Is It Excessive?](articles/xtdic-battery-when-dynamic-full-field-measurement-is-excessive.md#english-version) | Four decision variables, demand types, excessive cases and more direct alternatives |
 
 ---
 
@@ -1008,6 +1015,13 @@ LaVision（德国哥廷根）在光学诊断领域有悠久传承，产品涵盖
 | 237 | [三张云图加一条曲线怎么读：XTDIC 联动测试的输出解读](articles/xtdic-infrared-coupled-output-reading.md#chinese-version) | 位移云图、主应变、热像温度场、特征节点、四种误读 |
 | 238 | [从制斑到交付：XTDIC 联动红外热像的七段作业流程](articles/xtdic-infrared-coupled-workflow-checklist.md#chinese-version) | 七段作业流程、无机散斑、保温热平衡、同步采集、交付清单 |
 | 239 | [什么时候值得上这套系统：高温变形测量手段对比与 XTDIC 的应用位置](articles/xtdic-infrared-coupled-method-selection.md#chinese-version) | 五类手段、能力矩阵、三种典型需求、配置过剩情形 |
+| 240 | [电芯充放电变形为什么要「看过程」而不只「看结果」：XTDIC 与蓝光扫描各补一半证据](articles/xtdic-battery-charge-discharge-dynamic-full-field-overview.md#chinese-version) | 全场动态变形、两处鼓胀中心、残余位移、与蓝光扫描互证 |
+| 241 | [测电芯鼓胀要配什么：XTDIC-12M 的采集链路与输出清单](articles/xtdic-battery-swelling-measurement-configuration.md#chinese-version) | 采集链路、散斑与参考帧、同步、三类输出、常见缺项 |
+| 242 | [两处鼓胀中心怎么从萌生走到连通融合：Z 向位移云图的时序读法](articles/xtdic-battery-two-bulge-centres-cloudmap-evolution.md#chinese-version) | 充电四阶段、独立中心、扩散、融合、3D 全局云图、常见误读 |
+| 243 | [0.143 mm 与那条「不归零」的曲线，分别说明了什么？](articles/xtdic-battery-peak-displacement-residual-curve-reading.md#chinese-version) | 峰值位移读数、特征点曲线四段、残余鼓胀、数值口径 |
+| 244 | [从制斑到互证：一次充放电联合测试的五段作业流程](articles/xtdic-battery-charge-discharge-workflow-five-stages.md#chinese-version) | 五段作业与判据、失败信号、留档项、交付成果 |
+| 245 | [哪些结论 DIC 动态数据给不了：残余、寿命与安全判定的界线](articles/xtdic-battery-dynamic-data-boundaries-and-misreadings.md#chinese-version) | 证据边界、无安全判定、无寿命预测、常见误读、互证的正确用法 |
+| 246 | [什么时候值得上 XTDIC 动态全场测量，什么时候属于配置过剩？](articles/xtdic-battery-when-dynamic-full-field-measurement-is-excessive.md#chinese-version) | 四个判断变量、需求分型、配置过剩情形与更直接做法 |
 
 ---
 
