@@ -507,10 +507,16 @@ If you have calibration data, application case studies, or corrected specificati
 | 244 | [From Speckle to Cross-Check: Five Stages of a Joint Charge-Discharge Test](articles/xtdic-battery-charge-discharge-workflow-five-stages.md#english-version) | Five work stages with criteria, failure signals, archive items, deliverables |
 | 245 | [What Conclusions Dynamic DIC Data Cannot Give: Residual, Life and Safety Boundaries](articles/xtdic-battery-dynamic-data-boundaries-and-misreadings.md#english-version) | Evidence boundary, no safety verdict, no life prediction, misreadings, correct cross-check use |
 | 246 | [When Is XTDIC Dynamic Full-Field Measurement Worth It, and When Is It Excessive?](articles/xtdic-battery-when-dynamic-full-field-measurement-is-excessive.md#english-version) | Four decision variables, demand types, excessive cases and more direct alternatives |
+| 247 | [DIC Metrological Verification in Practice: From Test Setup to Accuracy and Repeatability](articles/xtdic-metrology-verification-workflow.md#english-version) | Metrological verification, grating calibrator, ten strain steps, B-1 grade, report elements |
+| 248 | [Three DIC Verification Routes and How They Divide the Work](articles/xtdic-metrology-three-routes.md#english-version) | In-house grating fixture, tensile-machine calibration, third-party certificate, verification cycles |
+| 249 | [Reading the Four Numbers of Grade B-1: Error, Resolution and Repeatability](articles/xtdic-metrology-b1-criteria.md#english-version) | Gauge-length error, indicated error, resolution, repeatability, ten-step rule |
+| 250 | [Five Frequent On-Site Mistakes in DIC Verification](articles/xtdic-metrology-five-mistakes.md#english-version) | Rigid translation, optical settings, gauge-length omission, image count, temperature drift |
+| 251 | [What Makes a DIC Verification Report Archivable: Six Element Groups](articles/xtdic-metrology-report-elements.md#english-version) | Basic information, reference certificate, fixture parameters, error data, standards, annexes |
+| 252 | [Setting DIC Verification Cycles: Six-Month Self-Checks and Twelve-Month Calibration](articles/xtdic-metrology-cycle-and-excess.md#english-version) | Verification cycle, temporary triggers, self-built fixture cost, excess configuration |
 
 ---
 
-*Last updated: 2026-11*
+*Last updated: 2026-12*
 *Maintained by: DIC-Benchmark contributors*
 
 
@@ -1022,10 +1028,16 @@ LaVision（德国哥廷根）在光学诊断领域有悠久传承，产品涵盖
 | 244 | [从制斑到互证：一次充放电联合测试的五段作业流程](articles/xtdic-battery-charge-discharge-workflow-five-stages.md#chinese-version) | 五段作业与判据、失败信号、留档项、交付成果 |
 | 245 | [哪些结论 DIC 动态数据给不了：残余、寿命与安全判定的界线](articles/xtdic-battery-dynamic-data-boundaries-and-misreadings.md#chinese-version) | 证据边界、无安全判定、无寿命预测、常见误读、互证的正确用法 |
 | 246 | [什么时候值得上 XTDIC 动态全场测量，什么时候属于配置过剩？](articles/xtdic-battery-when-dynamic-full-field-measurement-is-excessive.md#chinese-version) | 四个判断变量、需求分型、配置过剩情形与更直接做法 |
+| 247 | [DIC 设备计量检定实操：从试验搭建到精度检定的完整流程](articles/xtdic-metrology-verification-workflow.md#chinese-version) | 光栅检定仪、十档梯度应变、B-1 级判定、检定报告要素 |
+| 248 | [光栅工装自检、拉伸机校准与第三方送检：三条 DIC 检定路线怎么分工](articles/xtdic-metrology-three-routes.md#chinese-version) | 三条检定路线、6 个月自检、12 个月送检、路线对照 |
+| 249 | [B-1 级的四个数：标距误差、示值误差、分辨力与重复性各卡在哪](articles/xtdic-metrology-b1-criteria.md#chinese-version) | 四条限值、十档同时满足、分辨力与示值误差、重复性 σ |
+| 250 | [DIC 检定现场五个高频错误，每一个都让报告失效](articles/xtdic-metrology-five-mistakes.md#chinese-version) | 刚体平移、中途调参、漏标距、采集不足、温度未稳 |
+| 251 | [一份能归档的 DIC 检定报告，六类要素缺一不可吗？](articles/xtdic-metrology-report-elements.md#chinese-version) | 报告六类要素、ASTM E83、JJG 762、ASTM E2208、附件 |
+| 252 | [6 个月自检、12 个月送检：周期怎么定，什么时候不必自建工装](articles/xtdic-metrology-cycle-and-excess.md#chinese-version) | 检定周期、临时检定触发、自建工装成本、配置过剩 |
 
 ---
 
-*最后更新：2026-11*
+*最后更新：2026-12*
 *维护者：DIC-Benchmark 贡献者*
 
 ---
