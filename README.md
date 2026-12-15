@@ -513,6 +513,24 @@ If you have calibration data, application case studies, or corrected specificati
 | 250 | [Five Frequent On-Site Mistakes in DIC Verification](articles/xtdic-metrology-five-mistakes.md#english-version) | Rigid translation, optical settings, gauge-length omission, image count, temperature drift |
 | 251 | [What Makes a DIC Verification Report Archivable: Six Element Groups](articles/xtdic-metrology-report-elements.md#english-version) | Basic information, reference certificate, fixture parameters, error data, standards, annexes |
 | 252 | [Setting DIC Verification Cycles: Six-Month Self-Checks and Twelve-Month Calibration](articles/xtdic-metrology-cycle-and-excess.md#english-version) | Verification cycle, temporary triggers, self-built fixture cost, excess configuration |
+| 253 | [DIC System Calibration in Depth: From the Pinhole Model to Reconstruction Verification](articles/xtdic-calib-pinhole-workflow.md#english-version) | Pinhole model, intrinsics and extrinsics, distortion, target selection, capture rules, reconstruction check |
+| 254 | [Choosing a Calibration Target: Checkerboard vs Dot Array, Paper vs Quartz](articles/xtdic-calib-board-selection.md#english-version) | Corner detection, ellipse fitting, lithography targets, coverage ratio, feature pixel size |
+| 255 | [How to Capture 15-25 Calibration Images: Pose, Aperture, Reflections and Rigidity](articles/xtdic-calib-image-capture.md#english-version) | Pose diversity, tilt limits, aperture range, diffuse lighting, rigid mounting |
+| 256 | [Intrinsics, Extrinsics, Radial and Tangential Distortion: What Each Parameter Controls](articles/xtdic-calib-intrinsics-extrinsics.md#english-version) | Pinhole parameters, distortion origins, 2D vs 3D, Zhang method, error effects |
+| 257 | [Accepting a Calibration Result: Reprojection Error, Epipolar Error and Reconstructed Spacing](articles/xtdic-calib-acceptance-checks.md#english-version) | Three acceptance gates, failure handling, verification records, rework path |
+| 258 | [When Calibration Work Is Wasted, and When Micrometre-Grade Calibration Is Excessive](articles/xtdic-calib-failure-and-overkill.md#english-version) | Six failure types, root causes, accuracy tiers, over-configuration cases |
+| 259 | [Four Calibration Modes for 3D-DIC: Conventional, External Import, IR Fusion and 360 Degrees](articles/xtdic-calibway-overview.md#english-version) | Four modes, image counts, external import, three-camera common view, four-head workflow |
+| 260 | [Conventional Stereo Calibration vs External Parameter Import: Dividing the Two Routes](articles/xtdic-calibway-conventional-vs-import.md#english-version) | Route boundaries, common-view constraint, known distance, selection criteria |
+| 261 | [Calibration Models for Special Scenes: Glass, Water, Macro and Short-Focal Lenses](articles/xtdic-calibway-special-scenes.md#english-version) | Four special models, refraction and window effects, switching conditions |
+| 262 | [Calibrating an IR Camera Together with a Stereo Pair: The Three-Camera Common View](articles/xtdic-calibway-ir-fusion.md#english-version) | Common-view image, two-step coordinate unification, failure signals |
+| 263 | [Four Measuring Heads for 360-Degree Coverage: Three Steps of Joint Calibration](articles/xtdic-calibway-360-multihead.md#english-version) | Per-head calibration, pairwise parameters with seed points, 3D Fusion stitching |
+| 264 | [Choosing Among Four Calibration Modes: When a Single Head Is Enough](articles/xtdic-calibway-selection-excess.md#english-version) | Demand types, selection matrix, excess configuration, cost-benefit list |
+| 265 | [How Digital Speckle Measurement Is Computed: Principle, Features and Five Solving Steps](articles/xtdic-speckle-principle-pipeline.md#english-version) | DIC principle, 2D/3D, feature sources, ROI and parameters, output types |
+| 266 | [Where the Speckle Pattern Comes From: Natural Texture, Sprayed Dots and Landmarks](articles/xtdic-speckle-pattern-making.md#english-version) | Three feature sources, quality concerns, scene matching, selection table |
+| 267 | [ROI, Subset, Grid Step and Strain Window: Setting Four Computation Parameters](articles/xtdic-speckle-computation-parameters.md#english-version) | Parameter definitions, relationships, wrong-setting signals, noise balance |
+| 268 | [From Two Images to a Strain Map: Correction, Matching, Reconstruction, Tracking and Differentiation](articles/xtdic-speckle-five-step-solve.md#english-version) | Five-step chain, error sources per step, self-check list |
+| 269 | [2D-DIC vs 3D-DIC: When Is Plane Measurement Enough](articles/xtdic-speckle-2d-vs-3d.md#english-version) | Definition differences, applicable scenes, out-of-plane pitfalls, switching conditions |
+| 270 | [After the Contour Map: Reading Section Curves, Principal Strain and Concentration Zones](articles/xtdic-speckle-postprocessing-limits.md#english-version) | Output types, common misreadings, boundaries, post-processing checklist |
 
 ---
 
@@ -1034,6 +1052,24 @@ LaVision（德国哥廷根）在光学诊断领域有悠久传承，产品涵盖
 | 250 | [DIC 检定现场五个高频错误，每一个都让报告失效](articles/xtdic-metrology-five-mistakes.md#chinese-version) | 刚体平移、中途调参、漏标距、采集不足、温度未稳 |
 | 251 | [一份能归档的 DIC 检定报告，六类要素缺一不可吗？](articles/xtdic-metrology-report-elements.md#chinese-version) | 报告六类要素、ASTM E83、JJG 762、ASTM E2208、附件 |
 | 252 | [6 个月自检、12 个月送检：周期怎么定，什么时候不必自建工装](articles/xtdic-metrology-cycle-and-excess.md#chinese-version) | 检定周期、临时检定触发、自建工装成本、配置过剩 |
+| 253 | [DIC 系统标定深度解析：从针孔模型到重建验证的完整流程](articles/xtdic-calib-pinhole-workflow.md#chinese-version) | 针孔成像模型、内外参、畸变、标定板选型、采集规范、重建验证 |
+| 254 | [标定板怎么选：棋盘格与圆点阵列、纸质与石英的边界](articles/xtdic-calib-board-selection.md#chinese-version) | 角点识别、椭圆拟合、石英光刻板、面积占比、特征点像素尺寸 |
+| 255 | [标定图 15~25 张怎么拍：姿态、光圈、反光与刚性固定](articles/xtdic-calib-image-capture.md#chinese-version) | 姿态多样、倾角范围、光圈范围、漫射光源、刚性固定 |
+| 256 | [内参、外参、径向与切向畸变：针孔模型四类量各管什么](articles/xtdic-calib-intrinsics-extrinsics.md#chinese-version) | 针孔参数、畸变成因、2D 与 3D、张正友算法、参数误差后果 |
+| 257 | [标定结果怎么验收：重投影误差、极线误差与重建间距校核](articles/xtdic-calib-acceptance-checks.md#chinese-version) | 三道验收关、不达标处置、验收记录、返工路径 |
+| 258 | [标定白做的典型情形，以及什么时候不必追求微米级标定](articles/xtdic-calib-failure-and-overkill.md#chinese-version) | 六类失败、共同根源、精度分档、配置过剩情形 |
+| 259 | [3D-DIC 四种标定方式总览：常规、外部导入、红外融合与 360° 多测头](articles/xtdic-calibway-overview.md#chinese-version) | 四种方式、采集张数、外部导入、三相机共视、四测头三步 |
+| 260 | [常规立体标定与外部参数导入：两条路线怎么分工](articles/xtdic-calibway-conventional-vs-import.md#chinese-version) | 路线边界、共视约束、已知距离、选择判据 |
+| 261 | [隔玻璃、隔水、微距、短焦：特殊工况的标定模型怎么选](articles/xtdic-calibway-special-scenes.md#chinese-version) | 四类特殊模型、折射与窗口影响、切换条件 |
+| 262 | [红外相机与双目怎么标在一起：三相机共视那一步](articles/xtdic-calibway-ir-fusion.md#chinese-version) | 公共视野图、两步坐标系统一、失败信号 |
+| 263 | [四测头拼出 360°：多视角联合标定的三步做法](articles/xtdic-calibway-360-multihead.md#chinese-version) | 各自标定、种子点与多系统分析、3D Fusion 拼接 |
+| 264 | [四种标定方式怎么选：单测头够用时，哪些属配置过剩](articles/xtdic-calibway-selection-excess.md#chinese-version) | 需求分型、选择矩阵、配置过剩、成本收益清单 |
+| 265 | [数字散斑测量是怎么算出来的：原理、特征识别与五步解算](articles/xtdic-speckle-principle-pipeline.md#chinese-version) | DIC 原理、2D/3D、特征来源、ROI 与参数、后处理输出 |
+| 266 | [散斑从哪里来：自然纹理、人工喷涂与标志点的取舍](articles/xtdic-speckle-pattern-making.md#chinese-version) | 三种特征来源、质量关注点、场景匹配、选择表 |
+| 267 | [ROI、子集、网格步长、应变窗口：四个计算参数怎么设](articles/xtdic-speckle-computation-parameters.md#chinese-version) | 参数定义、相互关系、设错信号、分辨率与噪声平衡 |
+| 268 | [从两张图到应变云图：畸变校正、匹配、重建、追踪、微分](articles/xtdic-speckle-five-step-solve.md#chinese-version) | 五步链条、各步误差来源、自检清单 |
+| 269 | [2D-DIC 与 3D-DIC：什么时候平面测量就够](articles/xtdic-speckle-2d-vs-3d.md#chinese-version) | 定义差别、适用场景、离面位移的坑、切换条件 |
+| 270 | [出云图之后：截面曲线、主应变与集中区怎么读，边界在哪](articles/xtdic-speckle-postprocessing-limits.md#chinese-version) | 输出类型、常见误读、能力边界、后处理清单 |
 
 ---
 
