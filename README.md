@@ -531,6 +531,24 @@ If you have calibration data, application case studies, or corrected specificati
 | 268 | [From Two Images to a Strain Map: Correction, Matching, Reconstruction, Tracking and Differentiation](articles/xtdic-speckle-five-step-solve.md#english-version) | Five-step chain, error sources per step, self-check list |
 | 269 | [2D-DIC vs 3D-DIC: When Is Plane Measurement Enough](articles/xtdic-speckle-2d-vs-3d.md#english-version) | Definition differences, applicable scenes, out-of-plane pitfalls, switching conditions |
 | 270 | [After the Contour Map: Reading Section Curves, Principal Strain and Concentration Zones](articles/xtdic-speckle-postprocessing-limits.md#english-version) | Output types, common misreadings, boundaries, post-processing checklist |
+| 271 | [Why a Single-Camera DIC Setup Needs a Telecentric Lens: Magnification Error from Out-of-Plane Displacement](articles/xtdic-optic-telecentric-why.md#english-version) | Out-of-plane displacement, perspective distortion, constant magnification, single-camera limits |
+| 272 | [Perspective vs Telecentric Lenses: Imaging Geometry and What DIC Should Check](articles/xtdic-optic-perspective-vs-telecentric.md#english-version) | Two imaging geometries, magnification versus distance, parallax, field and depth |
+| 273 | [What a Telecentric Lens Fixes and What It Cannot Fix: A Boundary List](articles/xtdic-optic-what-telecentric-fixes.md#english-version) | Magnification and shape fixed, speckle, lighting, vibration and depth not fixed |
+| 274 | [Single Camera with a Telecentric Lens, or a Stereo Pair: Choosing the Route](articles/xtdic-optic-single-vs-stereo.md#english-version) | In-plane versus 3D, out-of-plane values, cost and bench complexity, mixed cases |
+| 275 | [Telecentric Lens Selection: Magnification, Depth of Field, Field of View and Working Distance](articles/xtdic-optic-selection-parameters.md#english-version) | Four coupled parameters, pixel matching, depth budget, selection checklist |
+| 276 | [When a Telecentric Lens Is Over-Configuration: Cases Where an Ordinary Lens Suffices](articles/xtdic-optic-overkill.md#english-version) | Four reverse questions, small motion, stereo cover, low resolution demand, cost |
+| 277 | [How Complex Lighting Affects DIC Accuracy: Six Situations and Error Mechanisms](articles/xtdic-light-what-complex-light-does.md#english-version) | Six lighting cases, contrast and SNR, false strain, flicker, glare and stray light |
+| 278 | [Underexposure and Overexposure: Greyscale, SNR and Saturation Limits](articles/xtdic-light-underexposure-overexposure.md#english-version) | Low brightness noise, saturation clipping, non-linearity, halo, exposure settings |
+| 279 | [Why Uneven Lighting Creates Spurious Strain](articles/xtdic-light-uniformity-false-strain.md#english-version) | Greyscale versus displacement gradient, vignetting, gradient shape, distinguishing true strain |
+| 280 | [Flicker, Mains Ripple and Long-Term Drift: Light in the Time Domain](articles/xtdic-light-flicker-and-stability.md#english-version) | Frame-to-frame greyscale drift, mains flicker, LED ageing, spurious shift, synchronisation |
+| 281 | [Glare, Shadow and Stray Light: Recognising and Blocking Three Field Disturbances](articles/xtdic-light-highlight-shadow.md#english-version) | Specular highlights, shadows, polluted edges, stray light paths, shielding and diffusion |
+| 282 | [Building the Lighting Setup: Area, Coaxial, Strobe, Ring and Light Path Closure](articles/xtdic-light-control-checklist.md#english-version) | Four light sources, uniformity and incidence, closure, speckle coordination, checklist |
+| 283 | [Choosing a Multi-Camera DIC System: Resolution, Frame Rate, Accuracy and Field of View](articles/xtdic-multicam-selection-guide.md#english-version) | Why multi-camera, resolution tiers, three speed tiers, accuracy pairs, field and software |
+| 284 | [Why More Cameras: Field Waste, Large Curvature and Pixel Utilisation](articles/xtdic-multicam-why-more-cameras.md#english-version) | Aspect-ratio waste, curved surfaces, subsystem overlap, master frame, 3D residual |
+| 285 | [Setting Resolution and Frame Rate: Static, Medium-Speed and Impact Tiers](articles/xtdic-multicam-resolution-frame-rate.md#english-version) | Trade-off, effective pixels, deformation time tiers, exposure limits, over and under specification |
+| 286 | [0.02, 0.01 and 0.005 Pixel, 50, 30 and 20 Microstrain: Reading Three Accuracy Tiers](articles/xtdic-multicam-accuracy-tiers.md#english-version) | Spatial versus strain accuracy, pixel to physical conversion, tier scenarios, acceptance |
+| 287 | [Multi-Camera Stitching: Overlap Zones, 3D Residual and One Master Frame](articles/xtdic-multicam-stitching-and-residual.md#english-version) | Three stitching tasks, overlap width, transform chain, residual use, seam errors |
+| 288 | [When One or Two Cameras Are Enough: Judging Multi-Camera Over-Configuration](articles/xtdic-multicam-overkill.md#english-version) | Four reverse questions, cost of extra cameras, trial before purchase, decision table |
 
 ---
 
@@ -1070,6 +1088,24 @@ LaVision（德国哥廷根）在光学诊断领域有悠久传承，产品涵盖
 | 268 | [从两张图到应变云图：畸变校正、匹配、重建、追踪、微分](articles/xtdic-speckle-five-step-solve.md#chinese-version) | 五步链条、各步误差来源、自检清单 |
 | 269 | [2D-DIC 与 3D-DIC：什么时候平面测量就够](articles/xtdic-speckle-2d-vs-3d.md#chinese-version) | 定义差别、适用场景、离面位移的坑、切换条件 |
 | 270 | [出云图之后：截面曲线、主应变与集中区怎么读，边界在哪](articles/xtdic-speckle-postprocessing-limits.md#chinese-version) | 输出类型、常见误读、能力边界、后处理清单 |
+| 271 | [单相机 DIC 为什么配远心镜头：离面位移引起的放大率误差](articles/xtdic-optic-telecentric-why.md#chinese-version) | 离面位移、透视畸变、恒定放大率、单相机的误差边界 |
+| 272 | [透视镜头与远心镜头：两种成像几何差在哪，DIC 该看哪几项](articles/xtdic-optic-perspective-vs-telecentric.md#chinese-version) | 两类成像几何、放大率随物距、视差与形状保持、视场与景深 |
+| 273 | [远心镜头能修什么、不能修什么：一张边界清单](articles/xtdic-optic-what-telecentric-fixes.md#chinese-version) | 能修放大率与形状，修不了散斑、光源、振动与景深不足 |
+| 274 | [单相机加远心镜头，还是直接上双相机立体测量](articles/xtdic-optic-single-vs-stereo.md#chinese-version) | 面内与三维、离面位移、成本与工位复杂度、混合场景 |
+| 275 | [远心镜头选型：放大倍率、景深、视场与工作距离怎么配](articles/xtdic-optic-selection-parameters.md#chinese-version) | 四个互相牵制的参数、像元匹配、景深预算、选型核对表 |
+| 276 | [远心镜头的配置过剩：什么情况下普通镜头就够用](articles/xtdic-optic-overkill.md#chinese-version) | 四个反向问题、微小离面位移、立体可覆盖、低分辨率需求、代价 |
+| 277 | [复杂光照怎么影响 DIC 精度：六种情形与误差机制](articles/xtdic-light-what-complex-light-does.md#chinese-version) | 六类光照情形、对比度与信噪比、虚假应变、闪烁、高光与杂散光 |
+| 278 | [欠曝与过曝：灰度、信噪比与饱和到底卡在哪条线](articles/xtdic-light-underexposure-overexposure.md#chinese-version) | 低亮度噪声、饱和削平、非线性响应、光晕伪影、曝光调法 |
+| 279 | [光照不均匀为什么会造出虚假应变](articles/xtdic-light-uniformity-false-strain.md#chinese-version) | 灰度梯度与位移梯度混淆、渐晕斑块、梯度形状、与真实应变区分 |
+| 280 | [闪烁、工频波动与长期漂移：时间维度上的光](articles/xtdic-light-flicker-and-stability.md#chinese-version) | 帧间灰度变化、工频闪烁、LED 老化、误判位移、同步做法 |
+| 281 | [高光、阴影与杂散光：现场三大干扰源怎么认、怎么挡](articles/xtdic-light-highlight-shadow.md#chinese-version) | 镜面高光、阴影遮挡、边缘污染、杂散光路径、遮光与柔化 |
+| 282 | [照明方案怎么搭：面光源、同轴、频闪、环形与光路封闭](articles/xtdic-light-control-checklist.md#chinese-version) | 四种光源、均匀性与入射角、光路封闭、与散斑配合、自检清单 |
+| 283 | [多相机 DIC 系统怎么选：分辨率、帧率、精度与视场逐项拆](articles/xtdic-multicam-selection-guide.md#chinese-version) | 为何多相机、分辨率档位、速度三档、两套精度、视场覆盖与软件 |
+| 284 | [为什么上多相机：视场浪费、大曲率与分辨率利用](articles/xtdic-multicam-why-more-cameras.md#chinese-version) | 长细比浪费、大曲率、子系统重叠区、统一主坐标、3D 残差 |
+| 285 | [分辨率与采集速度怎么定档：静态、中速、冲击三档](articles/xtdic-multicam-resolution-frame-rate.md#chinese-version) | 参数取舍、有效像素、变形时间分档、曝光约束、选高选低的代价 |
+| 286 | [0.02、0.01、0.005 像素与 50、30、20 με：精度三档怎么读](articles/xtdic-multicam-accuracy-tiers.md#chinese-version) | 空间与应变精度、像素到物理量、三档场景、指标条件、验收方法 |
+| 287 | [多相机拼接：重叠区、3D 残差与统一主坐标](articles/xtdic-multicam-stitching-and-residual.md#chinese-version) | 拼接三件事、重叠区宽度、坐标变换链、残差用法、接缝错台 |
+| 288 | [什么时候单相机或双相机就够：多相机的配置过剩判断](articles/xtdic-multicam-overkill.md#chinese-version) | 四个反向问题、多机代价、购买前试配、决策表与分型建议 |
 
 ---
 
