@@ -621,6 +621,24 @@ If you have calibration data, application case studies, or corrected specificati
 | 358 | [Dynamic stress intensity factor and crack velocity: from tip position per frame to fracture parameters](articles/xtdic-dynfrac-kid-velocity.md#english-version) | KId from tip displacement, velocity from length-time derivative, manual marking error |
 | 359 | [Bow-tie plastic zone and strain oscillation: what dynamic constitutive models need](articles/xtdic-dynfrac-bowtie-plastic.md#english-version) | Bow-tie plastic zone, stress wave reflection and strain oscillation, 12 percent lower KId |
 | 360 | [When high-speed DIC is not needed for dynamic fracture: quasi-static, single-point and downgrade decisions](articles/xtdic-dynfrac-when-not-needed.md#english-version) | Quasi-static cracks, single KId value only, lower frame rate sufficient, downgrade checklist |
+| 361 | [Motion parameters in wind tunnel tests: where contact instruments fail and how DIC solves them](articles/xtdic-tunnel-motion-overview.md#english-version) | Two section types, three speed bands, six parameters, marker-to-attitude solving chain |
+| 362 | [Three costs of contact measurement in a wind tunnel: stiffness, sparse points, slow response](articles/xtdic-tunnel-contact-limits.md#english-version) | Mounting disturbance, sparse points, lag, blockage and boundary layer |
+| 363 | [Six angles defined: pitch, yaw, roll and flap, lead-lag, torsion](articles/xtdic-tunnel-six-angles.md#english-version) | Definitions and geometric bases, fixed wing versus rotor, sign conventions |
+| 364 | [From markers to attitude angles: calibration, reference axes and frame matching](articles/xtdic-tunnel-attitude-extraction.md#english-version) | Stereo calibration, body axis and wing plane, rotor frame matching, reflections |
+| 365 | [Open or closed: measurement conditions in two wind tunnel sections](articles/xtdic-tunnel-open-closed.md#english-version) | Flow boundary, blockage, suitable tests, calibration transfer between sections |
+| 366 | [When one-point data suffices in wind tunnel motion tests: steady runs, balance data and over-configuration](articles/xtdic-tunnel-when-not-needed.md#english-version) | Single-point quantities, steady runs, existing balance and encoder data, excess setup |
+| 367 | [Heavy rotor wind tunnel tests: measuring three angles with DIC under high dynamics](articles/xtdic-tunnel-rotor-overview.md#english-version) | Rotor difficulties, three angle meanings, wide-field capture, disturbance, source Q&A |
+| 368 | [Large, flexible, heavy: why a heavy rotor is a hard measurement target in the wind tunnel](articles/xtdic-tunnel-heavy-rotor.md#english-version) | Size, blade flexibility, inertia, nonlinear swing, elastic torsion, flutter |
+| 369 | [Flap, lead-lag and torsion: what each rotor angle shows and which failure it tracks](articles/xtdic-tunnel-rotor-three-angles.md#english-version) | Amplitude, frequency, phase, dynamic damping, torsion lag and gradient |
+| 370 | [Whole rotor in one pass: wide-field capture and blade-to-blade consistency](articles/xtdic-tunnel-wide-field.md#english-version) | No stitching, multi-blade synchronisation, calibration limits, field boundaries |
+| 371 | [Open-jet airflow and closed-section reflection: taming two disturbances in rotor tests](articles/xtdic-tunnel-rotor-disturbance.md#english-version) | Airflow disturbance, cavity reflection, holding sub-arc-second and micrometre accuracy |
+| 372 | [When high-speed 3D-DIC is not needed for heavy rotors: single-point sensing and over-configuration](articles/xtdic-tunnel-rotor-when-not-needed.md#english-version) | Whole-aircraft load only, steady flap amplitude, low-frequency runs, excess configuration |
+| 373 | [Attitude angles and deformation in wind tunnel tests: a DIC scheme with three layers against vibration](articles/xtdic-tunnel-attitude-overview.md#english-version) | Three angle definitions, mapping, phase-locked derating, three anti-vibration layers, markers versus speckle |
+| 374 | [Pitch, yaw and roll: fixing the signs and reference bases of three attitude angles](articles/xtdic-tunnel-angle-definition.md#english-version) | Horizontal datum, projected axis, vertical plane, frame mapping, sign convention |
+| 375 | [When the camera shakes: hardware damping, dynamic positioning and live parameter updates in tunnel tests](articles/xtdic-tunnel-anti-vibration.md#english-version) | Airflow and rig resonance, rigid mounts, static markers, conjugate external-parameter correction |
+| 376 | [Too fast to see: phase-locked derating and same-phase triggering for propellers](articles/xtdic-tunnel-pll-derotation.md#english-version) | Top view, low exposure, frequency reading, first-frame phase lock, coupled shaking |
+| 377 | [Markers or speckle: what solves attitude angles, what captures deformation, and how to pair them](articles/xtdic-tunnel-marker-vs-speckle.md#english-version) | Mechanism difference, use and accuracy, combined workflow, camera expansion and cascade |
+| 378 | [When DIC is not needed for tunnel attitude angles: single-axis inertial units and over-configuration](articles/xtdic-tunnel-attitude-when-not-needed.md#english-version) | Single-axis angle, quasi-static incidence, existing encoders and balance, excess configuration |
 
 ---
 
@@ -1250,6 +1268,24 @@ LaVision（德国哥廷根）在光学诊断领域有悠久传承，产品涵盖
 | 358 | [动态应力强度因子与裂纹扩展速度：从每帧尖端位置到断裂参量](articles/xtdic-dynfrac-kid-velocity.md#chinese-version) | 尖端位移算 KId、长度-时间微分得速度、人工标记误差 |
 | 359 | [蝴蝶结形塑性区与应变振荡：动态本构模型需要什么数据](articles/xtdic-dynfrac-bowtie-plastic.md#chinese-version) | 蝴蝶结形塑性区、应力波反射致应变振荡、KId 低 12% |
 | 360 | [什么时候不必上高速 DIC 做动态断裂：准静态、单点与降档配置判断](articles/xtdic-dynfrac-when-not-needed.md#chinese-version) | 准静态裂纹、只要 KId 单值、低帧率够用、降档配置清单 |
+| 361 | [风洞里的运动参数怎么测：飞机模型的接触式短板与 DIC 全场解算](articles/xtdic-tunnel-motion-overview.md#chinese-version) | 两类试验段、三类风速段、六类参数、标记点到姿态角的解算链 |
+| 362 | [接触式测量在风洞里的三笔账：附加刚度、单点稀疏与动态跟不上](articles/xtdic-tunnel-contact-limits.md#chinese-version) | 安装扰动、测点稀疏、响应滞后、阻塞与边界层 |
+| 363 | [六个角度怎么定义：俯仰、偏航、滚转与挥舞、摆振、扭转](articles/xtdic-tunnel-six-angles.md#chinese-version) | 定义与几何基准、固定翼与旋翼各看什么、正负号约定 |
+| 364 | [从标记点到姿态角：双目标定、基准轴线与帧间匹配的解算链路](articles/xtdic-tunnel-attitude-extraction.md#chinese-version) | 双目标定、机身轴线与机翼基准面、旋翼帧间匹配、反光跳点 |
+| 365 | [开口还是闭口：两类风洞试验段的测量条件与配置差异](articles/xtdic-tunnel-open-closed.md#chinese-version) | 流场边界、阻塞与边界层、适用试验、标定能否跨试验段复用 |
+| 366 | [单点数据就够的风洞运动参数：稳态工况、天平数据与配置过剩判断](articles/xtdic-tunnel-when-not-needed.md#chinese-version) | 只要单点量、稳态工况、已有天平与编码器数据、配置过剩 |
+| 367 | [重型机翼旋翼风洞试验：高动态工况下 DIC 怎么测三类角度](articles/xtdic-tunnel-rotor-overview.md#chinese-version) | 旋翼难点、三角度意义、大视场覆盖、干扰与源文问答 |
+| 368 | [尺寸大、柔性高、惯量大：重型旋翼为什么是风洞里的测量硬骨头](articles/xtdic-tunnel-heavy-rotor.md#chinese-version) | 尺寸跨度、桨叶柔性、旋转惯量、非线性摆动、弹性扭转与颤振 |
+| 369 | [挥舞、摆振、扭转：旋翼三角度各看什么、各自对应什么失效风险](articles/xtdic-tunnel-rotor-three-angles.md#chinese-version) | 幅值频率相位、动态阻尼、扭转滞后与梯度形变 |
+| 370 | [整副旋翼一次覆盖：大视场同步采集与多支桨叶数据一致性](articles/xtdic-tunnel-wide-field.md#chinese-version) | 无需分段拼接、多支桨叶同步、标定与视场边界 |
+| 371 | [开口气流与闭口反光：旋翼测量里的两类干扰怎么压](articles/xtdic-tunnel-rotor-disturbance.md#chinese-version) | 气流扰动、腔体反光、亚角级与微米级精度的维持条件 |
+| 372 | [什么时候不必上高速 3D-DIC 测重型旋翼：单点传感够用与配置过剩判断](articles/xtdic-tunnel-rotor-when-not-needed.md#chinese-version) | 只测整机载荷、只要稳态挥舞幅值、低频工况、配置过剩 |
+| 373 | [风洞试验模型姿态角与变形测量：DIC 方案与振动干扰的三层解法](articles/xtdic-tunnel-attitude-overview.md#chinese-version) | 三角度定义、坐标系映射、锁相环降频、三层抗振、标记点与散斑 |
+| 374 | [俯仰、偏航、滚转：三个姿态角的正负号与参考基准怎么定](articles/xtdic-tunnel-angle-definition.md#chinese-version) | 水平面基准、投影线与基准轴、竖直铅垂面、坐标系映射、正负号约定 |
+| 375 | [相机自己在抖：风洞测量中的硬件抗振、动态定位与外参实时修正](articles/xtdic-tunnel-anti-vibration.md#chinese-version) | 强气流与共振、刚性支架、静止标记点基准、共轭检测外参修正 |
+| 376 | [螺旋桨转得太快看不清：锁相环降频拍摄与同相位触发](articles/xtdic-tunnel-pll-derotation.md#chinese-version) | 高空俯视、低曝光、读取运动频率、锁定首帧相位、强晃动耦合 |
+| 377 | [标记点还是散斑：姿态角解算与全场变形各用什么、怎么搭配](articles/xtdic-tunnel-marker-vs-speckle.md#chinese-version) | 机理差异、用途与精度、组合用法、多台相机扩展与级联 |
+| 378 | [什么时候不必上 DIC 测风洞姿态角：单点惯导够用与配置过剩判断](articles/xtdic-tunnel-attitude-when-not-needed.md#chinese-version) | 只要单轴角度、准静态攻角、已有编码器与天平、配置过剩 |
 
 ---
 
