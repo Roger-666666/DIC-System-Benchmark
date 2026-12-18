@@ -549,6 +549,24 @@ If you have calibration data, application case studies, or corrected specificati
 | 286 | [0.02, 0.01 and 0.005 Pixel, 50, 30 and 20 Microstrain: Reading Three Accuracy Tiers](articles/xtdic-multicam-accuracy-tiers.md#english-version) | Spatial versus strain accuracy, pixel to physical conversion, tier scenarios, acceptance |
 | 287 | [Multi-Camera Stitching: Overlap Zones, 3D Residual and One Master Frame](articles/xtdic-multicam-stitching-and-residual.md#english-version) | Three stitching tasks, overlap width, transform chain, residual use, seam errors |
 | 288 | [When One or Two Cameras Are Enough: Judging Multi-Camera Over-Configuration](articles/xtdic-multicam-overkill.md#english-version) | Four reverse questions, cost of extra cameras, trial before purchase, decision table |
+| 289 | [Micro-DIC Measurement Systems Explained: Three Units, Five Solving Steps and Key Indicators](articles/xtdic-micro-system-principle.md#english-version) | Stereo microscope plus DIC, three units, five solving steps, key indicators, applications |
+| 290 | [Configuring the Three Units of Micro-DIC: Measurement Set, Microscope and Thermal Loading](articles/xtdic-micro-three-units.md#english-version) | Unit roles, interface matching, magnification and camera pairing, what breaks without each |
+| 291 | [Five Solving Steps at Micro Scale: Speckle, Capture, Subset Matching, Displacement and Strain](articles/xtdic-micro-five-step-solve.md#english-version) | Speckle sizing, shallow depth of field, subset physical size, sub-pixel interpolation, noise |
+| 292 | [1-10 mm Field, 20 Microstrain, 0.1 Micrometre and -190 to 600 Degrees: Reading the Key Indicators](articles/xtdic-micro-key-indicators.md#english-version) | Indicator conditions, coupled constraints, why single figures cannot be compared |
+| 293 | [Materials, MEMS, Biomedicine, Packaging and Films: Where Micro-DIC Application Boundaries Lie](articles/xtdic-micro-application-map.md#english-version) | Five scenarios, sample and speckle premises, transparent samples, unsuitable cases |
+| 294 | [Selecting Micro-DIC and When It Is Unnecessary: Five Buying Points and Over-Configuration](articles/xtdic-micro-selection-and-excess.md#english-version) | Five selection points, noise floor, automation, service, macro-scale alternatives |
+| 295 | [Measuring Mechanical Properties of Micro-Scale Materials: Size Effect and Four Micro-DIC Strengths](articles/xtdic-micro-size-effect-testing.md#english-version) | Size effect, four challenges, four strengths, four test types, implementation points |
+| 296 | [Four Hurdles in Micro-Specimen Testing: Size Effect, Unmountable Sensors, Loading Control and Resolution](articles/xtdic-micro-four-challenges.md#english-version) | Why conventional sensors fail, gripping damage, sub-micrometre resolution, handover point |
+| 297 | [Micro Wires and Beams, Film Delamination, Micro-Pillar Compression and Interfacial Mechanics](articles/xtdic-micro-four-test-types.md#english-version) | Specimen forms, loading modes, reading DIC output, boundaries per test type |
+| 298 | [Speckle, Micro-Force Stage and Environment Control for Micro Specimens: Four Design Points](articles/xtdic-micro-sampling-and-loading.md#english-version) | Speckle-to-specimen sizing, millinewton loading, isolation and temperature, frame rate |
+| 299 | [From Displacement Fields to Modulus, Poisson Ratio and Fracture Toughness: Using Micro-DIC Data](articles/xtdic-micro-modulus-and-fracture.md#english-version) | Four data uses, model validation path, error sources, what cannot be interpreted |
+| 300 | [When Micro-DIC Is Not Needed: Macro Scale, Nano Scale and Multi-Scale Division of Labour](articles/xtdic-micro-when-not-needed.md#english-version) | Over-configuration test, AFM and SEM handover, cross-scale study layout |
+| 301 | [Micro-DIC with a Thermal Stage: System Architecture, Five-Step Workflow and Four Challenges](articles/xtdic-micro-thermal-stage-workflow.md#english-version) | Three units, five-step procedure, four challenges, three typical applications |
+| 302 | [Measurement Head, Hot-Cold Stage and Isolation Platform: Building the High-Temperature Micro-DIC Station](articles/xtdic-micro-thermal-three-units.md#english-version) | Parameter coupling, insulation cover and window, pneumatic isolation, auto calibration stage |
+| 303 | [Five Practical Steps of a High-Temperature Micro Test: Patterning, Calibration, Pre-Run, Sync Capture and Post-Processing](articles/xtdic-micro-thermal-five-steps.md#english-version) | Criteria per step, thermal cycle pre-run, 2-5 minute soak, 1 Hz capture, failure signs |
+| 304 | [Thermal Radiation, Heat Haze, Out-of-Plane Defocus and Speckle Flaking: Four High-Temperature Challenges](articles/xtdic-micro-thermal-four-challenges.md#english-version) | Physical causes, blue and UV LED plus narrowband filter, air knife, precious metal coating |
+| 305 | [Measuring Chip Thermal Warpage and Micro-Material CTE: Three Typical Micro-DIC Applications](articles/xtdic-micro-warpage-and-cte.md#english-version) | Warpage and CTE readout, CTE mismatch, layer deformation gradient, FEA validation |
+| 306 | [When High-Temperature Micro-DIC Is Excessive: Room Temperature Suffices, One Camera Suffices](articles/xtdic-micro-thermal-overkill.md#english-version) | Demand types, rework cost, trial before purchase, decision checklist |
 
 ---
 
@@ -1106,6 +1124,24 @@ LaVision（德国哥廷根）在光学诊断领域有悠久传承，产品涵盖
 | 286 | [0.02、0.01、0.005 像素与 50、30、20 με：精度三档怎么读](articles/xtdic-multicam-accuracy-tiers.md#chinese-version) | 空间与应变精度、像素到物理量、三档场景、指标条件、验收方法 |
 | 287 | [多相机拼接：重叠区、3D 残差与统一主坐标](articles/xtdic-multicam-stitching-and-residual.md#chinese-version) | 拼接三件事、重叠区宽度、坐标变换链、残差用法、接缝错台 |
 | 288 | [什么时候单相机或双相机就够：多相机的配置过剩判断](articles/xtdic-multicam-overkill.md#chinese-version) | 四个反向问题、多机代价、购买前试配、决策表与分型建议 |
+| 289 | [显微 DIC 测量系统原理与组成全解析：三个单元、五步解算与关键指标](articles/xtdic-micro-system-principle.md#chinese-version) | 体式显微镜加 DIC、三单元、五步解算、关键指标、应用领域 |
+| 290 | [显微 DIC 的三个单元怎么配：测量系统、显微镜与温度加载](articles/xtdic-micro-three-units.md#chinese-version) | 单元分工、接口匹配、倍率与相机配对、缺一不可的边界 |
+| 291 | [显微尺度下的五步解算：散斑、采集、子集匹配、位移场与应变场](articles/xtdic-micro-five-step-solve.md#chinese-version) | 散斑尺寸、浅景深、子集物理尺寸、亚像素插值、噪声放大 |
+| 292 | [1–10 mm 视野、20 με、0.1 μm 与 −190～600 ℃：关键指标怎么读](articles/xtdic-micro-key-indicators.md#chinese-version) | 指标成立条件、互相牵制、为何不能单一横评 |
+| 293 | [材料、MEMS、生物医学、电子封装与薄膜：显微 DIC 的应用边界在哪](articles/xtdic-micro-application-map.md#chinese-version) | 五类场景、样品与散斑前提、透明样品、不适用情形 |
+| 294 | [显微 DIC 怎么选、什么时候不必要：五条选购建议与配置过剩判断](articles/xtdic-micro-selection-and-excess.md#chinese-version) | 五条建议、噪声下限、自动化、服务、宏观替代方案 |
+| 295 | [微小尺寸材料的力学性能怎么测：尺寸效应与显微 DIC 的四项优势](articles/xtdic-micro-size-effect-testing.md#chinese-version) | 尺寸效应、四道挑战、四项优势、四类试验、实施要点 |
+| 296 | [微小样品测量的四道坎：尺寸效应、传感器装不上、加载控制与分辨率](articles/xtdic-micro-four-challenges.md#chinese-version) | 传统传感器为何失效、夹持损伤、亚微米分辨率、接手位置 |
+| 297 | [微丝微梁、薄膜剥离、微柱压缩与界面力学：四类微尺度试验怎么做](articles/xtdic-micro-four-test-types.md#chinese-version) | 样品形态、加载方式、DIC 输出读法、各自边界 |
+| 298 | [微小样品的散斑、加载台与环境控制：实验设计四要点](articles/xtdic-micro-sampling-and-loading.md#chinese-version) | 散斑与样品尺寸匹配、毫牛级加载、防震恒温防尘、帧率曝光 |
+| 299 | [从位移场到弹性模量、泊松比与断裂韧性：显微 DIC 数据怎么用](articles/xtdic-micro-modulus-and-fracture.md#chinese-version) | 四类数据用途、模型校验路径、误差来源、不可解读的部分 |
+| 300 | [什么时候不必上显微 DIC：宏观尺度、纳米尺度与多尺度分工](articles/xtdic-micro-when-not-needed.md#chinese-version) | 配置过剩判断、AFM 与 SEM 接手、跨尺度研究排布 |
+| 301 | [显微 DIC 搭配温控箱做高低温实验：系统构成、五步流程与四大挑战](articles/xtdic-micro-thermal-stage-workflow.md#chinese-version) | 三单元、五步流程、四大挑战、三类典型应用 |
+| 302 | [测量头、冷热台与隔振平台：高温显微 DIC 的工位怎么搭](articles/xtdic-micro-thermal-three-units.md#chinese-version) | 参数约束、绝热罩与观察窗、气动隔振、自动标定转台 |
+| 303 | [高温显微实验五步实操：制斑、标定、预实验、同步采集与后处理](articles/xtdic-micro-thermal-five-steps.md#chinese-version) | 每步判据、升降温循环、保温 2–5 分钟、1 Hz 采集、失败信号 |
+| 304 | [热辐射、热雾、离面失焦与散斑剥落：高温显微 DIC 四大难点怎么破](articles/xtdic-micro-thermal-four-challenges.md#chinese-version) | 物理成因、蓝光紫外补光与窄带滤光片、气刀、贵金属喷镀 |
+| 305 | [芯片热翘曲与微材料 CTE 怎么测：显微 DIC 的三类典型应用](articles/xtdic-micro-warpage-and-cte.md#chinese-version) | 翘曲量与 CTE 读取、CTE 不匹配、多层变形梯度、FEA 校验 |
+| 306 | [什么时候不必上高温显微 DIC：常温够用、单相机够用与配置过剩判断](articles/xtdic-micro-thermal-overkill.md#chinese-version) | 需求分型、返工成本、购置前试配、决策清单 |
 
 ---
 
