@@ -585,6 +585,24 @@ If you have calibration data, application case studies, or corrected specificati
 | 322 | [Thermal Barrier Coating, Combustor Creep and Cladding Necking: Reading Three Kinds of High-Temperature Data](articles/xtdic-hightemp-tbc-creep-cladding.md#english-version) | 1.5 percent edge strain at 1200 degrees, creep error below 3 percent, necking onset at 600 degrees |
 | 323 | [UHTC, MMC and Ceramic Matrix Composites: What Is Measured at Extreme Temperature and What Cannot Be Read](articles/xtdic-hightemp-uhmtc-characterisation.md#english-version) | Fracture toughness and thermal shock above 1500 degrees, CTOD at 1600 degrees, fretting wear |
 | 324 | [When High-Temperature Full-Field DIC Is Unnecessary: Room Temperature, Contact Methods and Over-Configuration](articles/xtdic-hightemp-when-not-needed.md#english-version) | Demand typing, conditions for the four values, over-configuration and decision checklist |
+| 325 | [DIC in High-Frequency Vibration and Modal Analysis: Five Application Values and Engineering Scenarios](articles/xtdic-vib-highfreq-overview.md#english-version) | Five values, technical premises, boundaries, engineering cases |
+| 326 | [Blade Flutter, Wing Bending-Torsion Coupling and Local PCB Resonance: Capturing Complex 3D Mode Shapes](articles/xtdic-vib-highfreq-3d-mode-shapes.md#english-version) | Why point sensing misses 3D modes, node lines and antinodes, 5 kHz blade case |
+| 327 | [MEMS Resonators, Microelectronic Packaging and Biological Cells: Measuring Microstructure Dynamics](articles/xtdic-vib-highfreq-mems.md#english-version) | Nanometre amplitude, MHz frequency, Q value, boundary of non-contact |
+| 328 | [Flutter, Galloping, Parametric Resonance and Shock Response: Evidence for Strongly Nonlinear Transients](articles/xtdic-vib-highfreq-nonlinear.md#english-version) | Full-field transient data, nonlinear model calibration, laminate flutter boundary |
+| 329 | [Strain Concentration and Micro-Cracks under High-Frequency Cyclic Load: Building Vibration Fatigue Life Models](articles/xtdic-vib-highfreq-fatigue.md#english-version) | In-situ observation, crack initiation and growth, thermal-mechanical case |
+| 330 | [NVH Simulation Boundary Conditions and Damping: Calibrating FEA and CFD Models with DIC Data](articles/xtdic-vib-highfreq-fea-calibration.md#english-version) | Dense full-field data, boundary and damping calibration, limit of confidence |
+| 331 | [DIC for Vibration Modal Analysis: How Modal Parameters Are Identified and What Must Hold](articles/xtdic-vib-parameter-identification.md#english-version) | Measurement chain, time and frequency analysis, mode shapes, damping, sampling |
+| 332 | [From Displacement History to Frequency Response: Two Reading Paths, Time and Frequency](articles/xtdic-vib-time-frequency-analysis.md#english-version) | Displacement-time curves, FFT to FRF and PSD, peaks as natural frequencies |
+| 333 | [Mode Shape Extraction: Combining Amplitude and Relative Phase into a Full-Field Shape](articles/xtdic-vib-mode-shape-extraction.md#english-version) | Displacement and strain mode shapes, fifty thousand points, one tenth spacing |
+| 334 | [Three Ways to Estimate Damping: Logarithmic Decrement, Half-Power Bandwidth and Algorithm Fitting](articles/xtdic-vib-damping-estimation.md#english-version) | Time-domain, frequency-domain and multi-algorithm fitting, cross-checking |
+| 335 | [Sampling Rate, Window Function and Frequency-Domain Decomposition: 5x Sampling, 0.01 Hz and Dense Modes](articles/xtdic-vib-sampling-window.md#english-version) | Nyquist, Hanning window, random and step excitation, 32-mode separation |
+| 336 | [Finite Element Updating and Cross-Validation: What 7.2 Percent to 0.8 Percent Tells Us](articles/xtdic-vib-fem-update-limit.md#english-version) | EMA missing local modes, boundary simplification error, laser Doppler comparison |
+| 337 | [How to Validate DIC Modal Analysis Reliability: Four Paths and Uncertainty Assessment](articles/xtdic-vib-reliability-validation.md#english-version) | Simulation comparison, sensor comparison, repeatability, tools, uncertainty |
+| 338 | [Comparing with Theory and Simulation: Using Relative Error and Modal Assurance Criterion](articles/xtdic-vib-vs-simulation.md#english-version) | Theoretical frequencies and shapes, 5 percent criterion, similarity indices |
+| 339 | [Comparing with Accelerometers and Displacement Gauges: Time History, Peaks and Phase Consistency](articles/xtdic-vib-vs-sensors.md#english-version) | Key-position layout, synchronous capture, reference point modal components |
+| 340 | [Repeatability Testing and Statistics: Mean, Standard Deviation and Reproducibility](articles/xtdic-vib-repeatability.md#english-version) | Condition consistency, repeated measurement, reading small scatter |
+| 341 | [Modal Indicator Function, Stabilisation Diagram and MAC: What Each Validation Tool Covers](articles/xtdic-vib-stabilization-mac.md#english-version) | Frequency-domain location, removing computational poles, correlation, physical plausibility |
+| 342 | [Speckle, Calibration, Synchronisation and Noise: Error Sources and Front-End Investment in DIC Modal Analysis](articles/xtdic-vib-uncertainty-and-pitfalls.md#english-version) | Frame rate, sync, denoising, PCA and SVD reduction, algorithm choice |
 
 ---
 
@@ -1178,6 +1196,24 @@ LaVision（德国哥廷根）在光学诊断领域有悠久传承，产品涵盖
 | 322 | [热障涂层、燃烧室蠕变与包壳管颈缩：三类高温数据怎么读](articles/xtdic-hightemp-tbc-creep-cladding.md#chinese-version) | 1200 ℃ 边缘 1.5% 应变集中、蠕变误差＜3%、600 ℃ 颈缩萌生 |
 | 323 | [UHTC、MMC 与陶瓷基复合材料：极端高温下测什么、读不出什么](articles/xtdic-hightemp-uhmtc-characterisation.md#chinese-version) | 1500 ℃ 以上断裂韧性与热冲击、1600 ℃ 三点弯曲 CTOD、微动磨损 |
 | 324 | [什么时候不必上高温全场 DIC：常温够用、接触式够用与配置过剩判断](articles/xtdic-hightemp-when-not-needed.md#chinese-version) | 需求分型、四条价值的兑现条件、配置过剩与决策清单 |
+| 325 | [DIC 在高频振动与模态分析研究中的应用：五类价值与工程场景](articles/xtdic-vib-highfreq-overview.md#chinese-version) | 五类价值、技术前提、边界、工程场景 |
+| 326 | [叶片颤振、机翼弯扭耦合与 PCB 局部共振：复杂三维振型怎么被测到](articles/xtdic-vib-highfreq-3d-mode-shapes.md#chinese-version) | 单点为何漏掉三维振型、节点线与反节点、5 kHz 叶片案例 |
+| 327 | [MEMS 谐振器、微电子封装与生物细胞：微观结构动态响应怎么测](articles/xtdic-vib-highfreq-mems.md#chinese-version) | 纳米级振幅、MHz 级频率、Q 值、非接触的必要性边界 |
+| 328 | [颤振、驰振、参数共振与冲击响应：强非线性瞬态过程怎么留证据](articles/xtdic-vib-highfreq-nonlinear.md#chinese-version) | 全场瞬态数据、非线性模型校准、层合板颤振边界 |
+| 329 | [高频循环载荷下的应变集中与微裂纹：振动疲劳寿命模型怎么建](articles/xtdic-vib-highfreq-fatigue.md#chinese-version) | 原位实时观测、微裂纹萌生与扩展、热-机耦合案例 |
+| 330 | [NVH 仿真边界条件与阻尼参数：DIC 数据怎么标定 FEA 与 CFD 模型](articles/xtdic-vib-highfreq-fea-calibration.md#chinese-version) | 高密度全场数据、边界与阻尼标定、仿真置信度边界 |
+| 331 | [DIC 用于振动模态分析：模态参数怎么识别、成立条件是什么](articles/xtdic-vib-parameter-identification.md#chinese-version) | 测量链路、时频分析、振型、阻尼、采样、交叉验证 |
+| 332 | [从位移时程到频响函数：时域与频域两条读取路径](articles/xtdic-vib-time-frequency-analysis.md#chinese-version) | 位移-时间曲线、FFT 到 FRF 与 PSD、峰值定固有频率 |
+| 333 | [振型提取：振幅与相对相位怎么拼出全场振型](articles/xtdic-vib-mode-shape-extraction.md#chinese-version) | 位移与应变模态振型、五万个以上测点、十分之一间距 |
+| 334 | [阻尼比三种估法：对数衰减、半功率带宽与算法拟合](articles/xtdic-vib-damping-estimation.md#chinese-version) | 时域、频域与多算法拟合、互相核对 |
+| 335 | [采样率、窗函数与频域分解：5 倍采样、0.01 Hz 分辨率与密集模态](articles/xtdic-vib-sampling-window.md#chinese-version) | 奈奎斯特、汉宁窗抑泄漏、随机与阶跃激励、32 阶模态分离 |
+| 336 | [有限元修正与交叉验证的边界：7.2% 到 0.8% 说明什么](articles/xtdic-vib-fem-update-limit.md#chinese-version) | EMA 丢局部模态、边界条件简化误差、激光多普勒测振仪对比 |
+| 337 | [DIC 模态分析的可靠性怎么验证：四条路径与不确定性评估](articles/xtdic-vib-reliability-validation.md#chinese-version) | 仿真对比、传感器对比、重复性、验证工具、不确定性 |
+| 338 | [与理论与仿真对比：相对误差与模态置信因子怎么用](articles/xtdic-vib-vs-simulation.md#chinese-version) | 理论固有频率与振型、±5% 判据、相似度指标 |
+| 339 | [与加速度计、位移计对比：位移时程、峰值与相位的一致性怎么核](articles/xtdic-vib-vs-sensors.md#chinese-version) | 关键位置布点、同步采集、参考点振型分量对比 |
+| 340 | [重复性测试与统计指标：均值、标准差与再现性](articles/xtdic-vib-repeatability.md#chinese-version) | 条件一致性、多次测量、波动小的判读 |
+| 341 | [模态指示函数、稳定图与 MAC：三个验证工具各管什么](articles/xtdic-vib-stabilization-mac.md#chinese-version) | 频域定频、时域剔除计算极点、相关性、物理合理性检查 |
+| 342 | [散斑、标定、同步与噪声：DIC 模态分析的误差源与前期投入](articles/xtdic-vib-uncertainty-and-pitfalls.md#chinese-version) | 帧率、同步、降噪、PCA/SVD 数据缩减、算法选择 |
 
 ---
 
