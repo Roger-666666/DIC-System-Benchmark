@@ -567,6 +567,24 @@ If you have calibration data, application case studies, or corrected specificati
 | 304 | [Thermal Radiation, Heat Haze, Out-of-Plane Defocus and Speckle Flaking: Four High-Temperature Challenges](articles/xtdic-micro-thermal-four-challenges.md#english-version) | Physical causes, blue and UV LED plus narrowband filter, air knife, precious metal coating |
 | 305 | [Measuring Chip Thermal Warpage and Micro-Material CTE: Three Typical Micro-DIC Applications](articles/xtdic-micro-warpage-and-cte.md#english-version) | Warpage and CTE readout, CTE mismatch, layer deformation gradient, FEA validation |
 | 306 | [When High-Temperature Micro-DIC Is Excessive: Room Temperature Suffices, One Camera Suffices](articles/xtdic-micro-thermal-overkill.md#english-version) | Demand types, rework cost, trial before purchase, decision checklist |
+| 307 | [Why Strain Measurement at Ultra-High Temperature Is Hard: Five Key Technologies and Four Application Values](articles/xtdic-ultrahigh-temp-overview.md#english-version) | Four dilemmas, five key technologies, four application values, boundaries |
+| 308 | [Strain Gauges, Extensometers and Point Measurement: Four Dilemmas at Ultra-High Temperature](articles/xtdic-ultrahigh-temp-sensor-limits.md#english-version) | Why contact methods fail, added stiffness, full-field gap, where DIC takes over |
+| 309 | [Heat-Resistant Lens, Cooling Design and Modular Protection: Keeping the Imaging Chain Alive at 1600 Degrees Celsius](articles/xtdic-ultrahigh-temp-cooled-optics.md#english-version) | Lens cooling and insulation, shields and kits, dusty and corrosive media |
+| 310 | [High-Temperature Ceramic and Metal-Based Speckle: Adhesion, Contrast and Thermal Cycling](articles/xtdic-ultrahigh-temp-speckle.md#english-version) | Failure modes under heat, oxidation and cycling, material selection boundary |
+| 311 | [Thermal Drift Compensation and Computing: Identifying Image Distortion and Turnaround Time](articles/xtdic-ultrahigh-temp-drift-compensation.md#english-version) | Air disturbance and radiation distortion, micrometre accuracy premises, real-time cost |
+| 312 | [When Ultra-High Temperature DIC Is Unnecessary: Temperature Tiers, Contact Methods and Over-Configuration](articles/xtdic-ultrahigh-temp-when-not-needed.md#english-version) | Demand typing, lower-temperature alternatives, rework cost, decision checklist |
+| 313 | [Strain Measurement at 3000 Degrees Celsius: Three Breakthroughs and Ultra-High Temperature Speckle Preparation](articles/xtdic-3000c-overview.md#english-version) | Three breakthroughs, speckle and optical chain, three application scenarios |
+| 314 | [Full Field, Thermal Interference Resistance and Dynamic Tracking: Premises Behind the Three Breakthroughs](articles/xtdic-3000c-three-breakthroughs.md#english-version) | Tens of thousands of points and 0.05 percent, stability in gas, cost of 1000 fps |
+| 315 | [YSZ Coating and Nano Composite Speckle: Reflectance Decay and Thermal Shock Cycling](articles/xtdic-3000c-ysz-speckle.md#english-version) | Plasma spraying, decay below 5 percent, over 200 cycles, premises and boundary |
+| 316 | [Dual Narrowband Filtering and Sapphire Window: Blocking Thermal Radiation Noise and Heat Flux](articles/xtdic-3000c-filtering-window.md#english-version) | 808 and 1064 nm bands, 8 mm sapphire, 160 kW per square metre, trade-offs |
+| 317 | [Throat Liner, Divertor Target and Thermal Protection System: What Each Extreme Scenario Measures](articles/xtdic-3000c-three-scenarios.md#english-version) | Anisotropic strain at 2900 degrees, crack growth in graded material, warpage at Ma7 |
+| 318 | [When a 3000 Degrees Celsius Setup Is Unnecessary: Temperature Tiers, Downgraded Configuration and Rework Cost](articles/xtdic-3000c-overkill.md#english-version) | Demand typing, 1500 versus 3000 degrees tier, over-configuration judgement |
+| 319 | [High-Temperature Full-Field Strain Measurement System: Four Challenges, Four Breakthroughs and Key Applications](articles/xtdic-hightemp-system-overview.md#english-version) | Four challenges, four breakthroughs, application data, four core values |
+| 320 | [Strong Radiation, Speckle Failure, Thermal Disturbance and Calibration Drift: Four Barriers of High-Temperature DIC](articles/xtdic-hightemp-four-challenges.md#english-version) | Physical causes, how they compound, consequences if unresolved |
+| 321 | [Ceramic Speckle, Narrowband Illumination, Drift Compensation and Cooling Protection: Putting Four Breakthroughs to Work](articles/xtdic-hightemp-four-breakthroughs.md#english-version) | 1000 and 1600 degrees speckle tiers, filter matching, reference points, water and air cooling |
+| 322 | [Thermal Barrier Coating, Combustor Creep and Cladding Necking: Reading Three Kinds of High-Temperature Data](articles/xtdic-hightemp-tbc-creep-cladding.md#english-version) | 1.5 percent edge strain at 1200 degrees, creep error below 3 percent, necking onset at 600 degrees |
+| 323 | [UHTC, MMC and Ceramic Matrix Composites: What Is Measured at Extreme Temperature and What Cannot Be Read](articles/xtdic-hightemp-uhmtc-characterisation.md#english-version) | Fracture toughness and thermal shock above 1500 degrees, CTOD at 1600 degrees, fretting wear |
+| 324 | [When High-Temperature Full-Field DIC Is Unnecessary: Room Temperature, Contact Methods and Over-Configuration](articles/xtdic-hightemp-when-not-needed.md#english-version) | Demand typing, conditions for the four values, over-configuration and decision checklist |
 
 ---
 
@@ -1142,6 +1160,24 @@ LaVision（德国哥廷根）在光学诊断领域有悠久传承，产品涵盖
 | 304 | [热辐射、热雾、离面失焦与散斑剥落：高温显微 DIC 四大难点怎么破](articles/xtdic-micro-thermal-four-challenges.md#chinese-version) | 物理成因、蓝光紫外补光与窄带滤光片、气刀、贵金属喷镀 |
 | 305 | [芯片热翘曲与微材料 CTE 怎么测：显微 DIC 的三类典型应用](articles/xtdic-micro-warpage-and-cte.md#chinese-version) | 翘曲量与 CTE 读取、CTE 不匹配、多层变形梯度、FEA 校验 |
 | 306 | [什么时候不必上高温显微 DIC：常温够用、单相机够用与配置过剩判断](articles/xtdic-micro-thermal-overkill.md#chinese-version) | 需求分型、返工成本、购置前试配、决策清单 |
+| 307 | [超高温环境应变测量难在哪：DIC 的五项关键技术与四类应用价值](articles/xtdic-ultrahigh-temp-overview.md#chinese-version) | 四类困境、五项关键技术、四类应用价值、边界 |
+| 308 | [应变片、引伸计与单点测量：超高温下的四类测量困境](articles/xtdic-ultrahigh-temp-sensor-limits.md#chinese-version) | 接触式为何失效、附加刚度、全场缺口、DIC 接手位置 |
+| 309 | [耐高温镜头、冷却设计与模块化防护：成像链路怎么在 1600 ℃ 活下来](articles/xtdic-ultrahigh-temp-cooled-optics.md#chinese-version) | 镜头冷却与隔热、屏蔽罩与保护套件、多尘多腐蚀介质 |
+| 310 | [高温陶瓷与金属基散斑：附着力、对比度与热循环](articles/xtdic-ultrahigh-temp-speckle.md#chinese-version) | 超高温氧化热循环下的失效模式、选材边界 |
+| 311 | [热漂移补偿与算力：图像畸变怎么识别、结果能出多快](articles/xtdic-ultrahigh-temp-drift-compensation.md#chinese-version) | 空气扰动与热辐射畸变、微米级成立条件、实时输出代价 |
+| 312 | [什么时候不必上超高温 DIC：温度分档、接触式够用与配置过剩判断](articles/xtdic-ultrahigh-temp-when-not-needed.md#chinese-version) | 需求分型、中低温替代、返工成本、决策清单 |
+| 313 | [3000 ℃ 超高温应变测量：三项突破与超高温散斑制备方案](articles/xtdic-3000c-overview.md#chinese-version) | 三项突破、散斑与光学链路、三类应用场景 |
+| 314 | [全场、抗热干扰与动态追踪：三项突破各自的成立条件](articles/xtdic-3000c-three-breakthroughs.md#chinese-version) | 上万个测点与 ±0.05%、燃气中稳定前提、1000 fps 的代价 |
+| 315 | [YSZ 涂层与纳米复合散斑：反射率衰减与热冲击循环](articles/xtdic-3000c-ysz-speckle.md#chinese-version) | 等离子喷涂、＜5% 衰减、＞200 次循环、成立条件与边界 |
+| 316 | [双窄带滤光与蓝宝石防护窗：热辐射噪声与热流密度怎么挡](articles/xtdic-3000c-filtering-window.md#chinese-version) | 808 与 1064 nm 双窄带、8 mm 蓝宝石、160 kW/m²、取舍 |
+| 317 | [喉衬、偏滤器靶板与热防护系统：三类极端场景各自测什么](articles/xtdic-3000c-three-scenarios.md#chinese-version) | 2900 ℃ 各向异性应变、梯度材料裂纹扩展、Ma7 气动加热翘曲 |
+| 318 | [什么时候不必上 3000 ℃ 方案：温度分档、降档配置与返工成本](articles/xtdic-3000c-overkill.md#chinese-version) | 需求分型、1500 ℃ 档与 3000 ℃ 档、配置过剩判断 |
+| 319 | [高温全场应变测量系统：四大挑战、四项突破与关键应用](articles/xtdic-hightemp-system-overview.md#chinese-version) | 四大挑战、四项突破、关键应用数据、四条核心价值 |
+| 320 | [强热辐射、散斑失效、热扰动与标定漂移：高温 DIC 的四道坎](articles/xtdic-hightemp-four-challenges.md#chinese-version) | 物理成因、彼此叠加关系、不解决的后果 |
+| 321 | [陶瓷散斑、窄带照明、热漂移补偿与冷却防护：四项突破怎么落地](articles/xtdic-hightemp-four-breakthroughs.md#chinese-version) | 1000 ℃ 与 1600 ℃ 两档散斑、滤光匹配、背景参考点、水冷气冷 |
+| 322 | [热障涂层、燃烧室蠕变与包壳管颈缩：三类高温数据怎么读](articles/xtdic-hightemp-tbc-creep-cladding.md#chinese-version) | 1200 ℃ 边缘 1.5% 应变集中、蠕变误差＜3%、600 ℃ 颈缩萌生 |
+| 323 | [UHTC、MMC 与陶瓷基复合材料：极端高温下测什么、读不出什么](articles/xtdic-hightemp-uhmtc-characterisation.md#chinese-version) | 1500 ℃ 以上断裂韧性与热冲击、1600 ℃ 三点弯曲 CTOD、微动磨损 |
+| 324 | [什么时候不必上高温全场 DIC：常温够用、接触式够用与配置过剩判断](articles/xtdic-hightemp-when-not-needed.md#chinese-version) | 需求分型、四条价值的兑现条件、配置过剩与决策清单 |
 
 ---
 
