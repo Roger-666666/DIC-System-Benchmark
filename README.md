@@ -603,6 +603,24 @@ If you have calibration data, application case studies, or corrected specificati
 | 340 | [Repeatability Testing and Statistics: Mean, Standard Deviation and Reproducibility](articles/xtdic-vib-repeatability.md#english-version) | Condition consistency, repeated measurement, reading small scatter |
 | 341 | [Modal Indicator Function, Stabilisation Diagram and MAC: What Each Validation Tool Covers](articles/xtdic-vib-stabilization-mac.md#english-version) | Frequency-domain location, removing computational poles, correlation, physical plausibility |
 | 342 | [Speckle, Calibration, Synchronisation and Noise: Error Sources and Front-End Investment in DIC Modal Analysis](articles/xtdic-vib-uncertainty-and-pitfalls.md#english-version) | Frame rate, sync, denoising, PCA and SVD reduction, algorithm choice |
+| 343 | [Full-field strain measurement at the crack tip: where traditional methods fail and how DIC bridges the gap](articles/xtdic-cracktip-overview.md#english-version) | Three traditional limits, three DIC capabilities, three values, CT specimen case |
+| 344 | [Strain gauges, extensometers and point measurement: gauge-length averaging and bonding interference at the crack tip](articles/xtdic-cracktip-gauge-limits.md#english-version) | 1-3 mm gauge averaging, 0.2 to 5 percent flattened, bonding interference, CMOD limits |
+| 345 | [From 0.2 to 5 percent within tens of micrometres: reading steep strain gradients and plastic zone shape](articles/xtdic-cracktip-gradient-plastic-zone.md#english-version) | Steep gradient, 0.2 mm plastic zone, circle to heart shape, strain concentration factor |
+| 346 | [J integral and stress intensity factor: two routes from the crack tip displacement field to fracture parameters](articles/xtdic-cracktip-j-integral-k.md#english-version) | Path integral and displacement extrapolation, compliance comparison, complex geometry |
+| 347 | [Automatic crack growth tracking and da/dN: removing the manual reading every 5000 cycles](articles/xtdic-cracktip-growth-tracking.md#english-version) | Built-in crack detection, tip position per frame, length-time curves, manual reading cost |
+| 348 | [When a full field is not needed for crack tip analysis: sufficient point parameters and excess configuration](articles/xtdic-cracktip-when-not-needed.md#english-version) | CMOD or growth length sufficient, low-gradient room-temperature tests, rework cost |
+| 349 | [Composite delamination and debonding: how surface strain fields reveal internal cracks](articles/xtdic-delam-overview.md#english-version) | Four difficulties, surface inversion principle, three means, four values, wind blade case |
+| 350 | [Invisible delamination: concealment, coupled damage modes and three-dimensional crack networks](articles/xtdic-delam-hidden-coupling.md#english-version) | Concealment, matrix cracking and fibre breakage coupled with debonding, through-thickness growth |
+| 351 | [A 5 mm strain island, 30 percent higher: reading microstrain precursors above the noise](articles/xtdic-delam-strain-island.md#english-version) | Tens of microstrain precursors, island growth, band front versus line-like zones |
+| 352 | [CTOD and traction-separation: calibrating cohesive zone parameters with DIC data](articles/xtdic-delam-czm-calibration.md#english-version) | CTOD from displacement difference, traction-separation curves, layup comparison and optimisation |
+| 353 | [High-resolution macro, dual-surface measurement and DVC: three ways to view internal cracks and their limits](articles/xtdic-delam-three-means.md#english-version) | Twenty-megapixel macro, dual-surface penetration check, X-ray CT with DVC for translucent laminates |
+| 354 | [When high-resolution DIC is not needed for delamination monitoring: enough NDT and signs of overconfiguration](articles/xtdic-delam-when-not-needed.md#english-version) | NDT sufficient, final dimensions only, translucent material goes to DVC, excess configuration |
+| 355 | [High-speed dynamic fracture: how millisecond crack growth is recorded quantitatively](articles/xtdic-dynfrac-overview.md#english-version) | Three difficulties, high-speed camera and pre-trigger, adaptive subset, armour steel case |
+| 356 | [1 MHz sampling and micron resolution: resolving the conflict between time and space](articles/xtdic-dynfrac-time-space.md#english-version) | 1000 m/s and 1 MHz, inertia shrinks the plastic zone, pixel and frame rate trade-off |
+| 357 | [Triggering a random initiation: pre-trigger circular recording and the synchronisation chain](articles/xtdic-dynfrac-trigger-pretrigger.md#english-version) | Acoustic emission or strain gauge trigger, buffer before initiation, cost of early and late triggers |
+| 358 | [Dynamic stress intensity factor and crack velocity: from tip position per frame to fracture parameters](articles/xtdic-dynfrac-kid-velocity.md#english-version) | KId from tip displacement, velocity from length-time derivative, manual marking error |
+| 359 | [Bow-tie plastic zone and strain oscillation: what dynamic constitutive models need](articles/xtdic-dynfrac-bowtie-plastic.md#english-version) | Bow-tie plastic zone, stress wave reflection and strain oscillation, 12 percent lower KId |
+| 360 | [When high-speed DIC is not needed for dynamic fracture: quasi-static, single-point and downgrade decisions](articles/xtdic-dynfrac-when-not-needed.md#english-version) | Quasi-static cracks, single KId value only, lower frame rate sufficient, downgrade checklist |
 
 ---
 
@@ -1214,6 +1232,24 @@ LaVision（德国哥廷根）在光学诊断领域有悠久传承，产品涵盖
 | 340 | [重复性测试与统计指标：均值、标准差与再现性](articles/xtdic-vib-repeatability.md#chinese-version) | 条件一致性、多次测量、波动小的判读 |
 | 341 | [模态指示函数、稳定图与 MAC：三个验证工具各管什么](articles/xtdic-vib-stabilization-mac.md#chinese-version) | 频域定频、时域剔除计算极点、相关性、物理合理性检查 |
 | 342 | [散斑、标定、同步与噪声：DIC 模态分析的误差源与前期投入](articles/xtdic-vib-uncertainty-and-pitfalls.md#chinese-version) | 帧率、同步、降噪、PCA/SVD 数据缩减、算法选择 |
+| 343 | [裂纹尖端全场应变测量：传统方法之困与 DIC 的破局路径](articles/xtdic-cracktip-overview.md#chinese-version) | 三项传统局限、三项能力、三条价值、CT 试样案例 |
+| 344 | [应变片、引伸计与单点测量：裂纹尖端的标距平均与贴片干扰](articles/xtdic-cracktip-gauge-limits.md#chinese-version) | 1–3 mm 标距平均、0.2% 到 5% 梯度被抹平、贴片干扰、CMOD 只给张开量 |
+| 345 | [几十微米内 0.2% 到 5%：高应变梯度与塑性区形状怎么读](articles/xtdic-cracktip-gradient-plastic-zone.md#chinese-version) | 陡峭梯度、0.2 mm 塑性区、圆形到心形演化、应变集中系数 |
+| 346 | [J 积分与应力强度因子：从裂纹尖端位移场到断裂参量的两条路径](articles/xtdic-cracktip-j-integral-k.md#chinese-version) | 回路积分与位移外推、对比柔度法、复杂几何与加载条件 |
+| 347 | [裂纹扩展自动追踪与 da/dN：每 5000 次循环人工读数怎么省掉](articles/xtdic-cracktip-growth-tracking.md#chinese-version) | 内置裂纹识别、逐帧尖端位置、长度-时间曲线、人工读数成本 |
+| 348 | [什么时候不必上 DIC 做裂纹尖端分析：单点参数够用与配置过剩判断](articles/xtdic-cracktip-when-not-needed.md#chinese-version) | 只测 CMOD 或长度够用、常温低梯度、配置过剩与返工成本 |
+| 349 | [复合材料分层与脱粘：表面应变场怎么反演内部裂纹](articles/xtdic-delam-overview.md#chinese-version) | 四个难点、表面反演原理、三种手段、四条价值、风电叶片案例 |
+| 350 | [看不见的分层：隐蔽性、多模式耦合与三维裂纹网络](articles/xtdic-delam-hidden-coupling.md#chinese-version) | 隐蔽性、基体开裂与纤维断裂耦合脱粘、沿厚度扩展 |
+| 351 | [5 mm 应变集中岛与 30% 高出：微应变级前兆怎么从噪声里读出来](articles/xtdic-delam-strain-island.md#chinese-version) | 几十微应变前兆、岛扩大移动、高应变带前沿 vs 线状高应变区 |
+| 352 | [CTOD 与牵引-分离关系：内聚力模型参数怎么用 DIC 数据标定](articles/xtdic-delam-czm-calibration.md#chinese-version) | 位移差给 CTOD、牵引-分离曲线、铺层对比与优化 |
+| 353 | [高分辨微距、双面测量与 DVC：看内部裂纹的三种手段与边界](articles/xtdic-delam-three-means.md#chinese-version) | 两千万像素级微距、双面判穿透、透明或半透明层合板用 X 射线 CT+DVC |
+| 354 | [什么时候不必上高分辨 DIC 做分层监测：无损检测够用与配置过剩判断](articles/xtdic-delam-when-not-needed.md#chinese-version) | 无损检测已够、只要终态尺寸、透明材料走 DVC、配置过剩 |
+| 355 | [高速动态断裂：毫秒级裂纹扩展怎么被定量记录](articles/xtdic-dynfrac-overview.md#chinese-version) | 三个难点、高速相机与预触发、自适应子区、装甲钢案例 |
+| 356 | [1 MHz 采样与微米级分辨：时间分辨率与空间分辨率的矛盾怎么解](articles/xtdic-dynfrac-time-space.md#chinese-version) | 1000 m/s 与 1 MHz、惯性效应缩小塑性区、像素与帧率取舍 |
+| 357 | [随机起裂的触发难题：预触发循环记录与同步链路](articles/xtdic-dynfrac-trigger-pretrigger.md#chinese-version) | 声发射或应变片触发、起裂前循环缓存、过早过晚的代价 |
+| 358 | [动态应力强度因子与裂纹扩展速度：从每帧尖端位置到断裂参量](articles/xtdic-dynfrac-kid-velocity.md#chinese-version) | 尖端位移算 KId、长度-时间微分得速度、人工标记误差 |
+| 359 | [蝴蝶结形塑性区与应变振荡：动态本构模型需要什么数据](articles/xtdic-dynfrac-bowtie-plastic.md#chinese-version) | 蝴蝶结形塑性区、应力波反射致应变振荡、KId 低 12% |
+| 360 | [什么时候不必上高速 DIC 做动态断裂：准静态、单点与降档配置判断](articles/xtdic-dynfrac-when-not-needed.md#chinese-version) | 准静态裂纹、只要 KId 单值、低帧率够用、降档配置清单 |
 
 ---
 
