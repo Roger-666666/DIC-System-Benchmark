@@ -675,6 +675,24 @@ If you have calibration data, application case studies, or corrected specificati
 | 412 | [Single camera or stereo: sparse texture, calibration cost and matching risk](articles/xtdic-smallcomp-single-vs-stereo.md#english-version) | Simple setup, low cost, 2D target, stereo matching risk, in-plane and small out-of-plane |
 | 413 | [Tiny features and speckle: 5 million pixels, sub-pixel algorithms, spray and lithography](articles/xtdic-smallcomp-resolution-speckle.md#english-version) | High resolution, solder joints and micro beams, sub-pixel, spray and lithography, coaxial lighting |
 | 414 | [When not to use telecentric single-camera DIC: large parts, clear out-of-plane motion and surplus setups](articles/xtdic-smallcomp-when-not-needed.md#english-version) | Large parts, clear out-of-plane, single-point gauge, depth of field, excess configuration |
+| 415 | [The limits of 2D and the role of 3D: why a DIC plan often starts in three dimensions](articles/xtdic-2d3d-overview.md#english-version) | Boundaries, six industry demands, limits of 2D, what 3D fills, source Q&A |
+| 416 | [When the planar assumption breaks: how out-of-plane displacement skews 2D-DIC results](articles/xtdic-2d3d-planar-limit.md#english-version) | Planar premise, five sources of W, perspective error, amplification, missing components |
+| 417 | [Where to hand off: comparing and connecting 2D and 3D results in one test](articles/xtdic-2d3d-handoff.md#english-version) | Two data sets, in-plane comparison, upgrade timing, frame alignment, mismatch causes |
+| 418 | [Who is pushing 3D-DIC into the mainstream: the aerospace, automotive, civil and materials demand list](articles/xtdic-2d3d-industry-demand.md#english-version) | Aerospace extremes, automotive stiffness and crash, civil models, materials, translating to metrics |
+| 419 | [What a simulation needs for calibration: how full-field three-dimensional deformation data validates and corrects finite element models](articles/xtdic-2d3d-cae-validation.md#english-version) | Error sources, displacement and strain comparison, failure points, boundary and material updating |
+| 420 | [When 3D-DIC is not needed: 2D is simpler while the planar assumption holds](articles/xtdic-2d3d-when-not-needed.md#english-version) | Object check, single-camera cases, stereo cost, budget and schedule, three-condition checklist |
+| 421 | [One camera can still do real work: four advantages and three scenarios of 2D-DIC](articles/xtdic-2dadv-overview.md#english-version) | In-plane quantities, four advantages, thin films, high-rate planar events, conditions |
+| 422 | [One camera, one calibration: the cost ledger and deployment pace of 2D-DIC](articles/xtdic-2dadv-cost-setup.md#english-version) | System parts, hardware cost, simple calibration, light processing, training, saved and paid |
+| 423 | [Films, boards, solder joints and tissue slices: four landing points for in-plane measurement](articles/xtdic-2dadv-inplane-cases.md#english-version) | Thin-film tests, circuit board strain, solder fatigue, tissue tension, layout points |
+| 424 | [Thousands to tens of thousands of frames: why ballistic impact and microsecond fracture favour one camera](articles/xtdic-2dadv-highspeed-planar.md#english-version) | High-rate needs, what one camera saves, ballistic impact, microsecond fracture, in-plane modes |
+| 425 | [Far away, large area: the practical value of 2D-DIC as a low-threshold entry](articles/xtdic-2dadv-farfield-entry.md#english-version) | Large-scale challenges, bridge panels, blade sections, long-range layout, teaching labs, limits |
+| 426 | [The red lines of 2D-DIC error: past 1% out-of-plane or a tilted axis, stop forcing it](articles/xtdic-2dadv-error-redline.md#english-version) | W against distance, axis tilt, lighting and speckle, triple violation, self-check, two ways out |
+| 427 | [From plane to space: internal logic and external conditions behind mainstream 3D-DIC](articles/xtdic-3dmain-overview.md#english-version) | Three-dimensional deformation, five sources of W, three error chains, 3D output, hardware and software |
+| 428 | [Perspective error and amplification: balancing out-of-plane motion W against working distance Z](articles/xtdic-3dmain-perspective-error.md#english-version) | Projection geometry, origin of perspective error, W over Z ratio, strain distortion, missing terms |
+| 429 | [Measuring more: three-dimensional displacement fields and the six-component strain tensor](articles/xtdic-3dmain-true-3d-tensor.md#english-version) | Stereo coordinates, U V W, six strain components, volume strain, curved parts, springback |
+| 430 | [Buckling, impact, vibration, biomechanics: scenes where three-dimensional deformation is unavoidable](articles/xtdic-3dmain-harsh-scenes.md#english-version) | Thin walls, buckling modes, impact history, full modal, joints and tissue, occlusion robustness |
+| 431 | [Lower hardware prices, steadier algorithms: external conditions behind 3D-DIC adoption](articles/xtdic-3dmain-cost-maturity.md#english-version) | Camera performance and price, parallel computing, sync and calibration, software automation, sub-pixel |
+| 432 | [When not to use 3D-DIC: single points, planar tests and over-configuration](articles/xtdic-3dmain-when-not-needed.md#english-version) | Single-point cases, planar tests, budget and training, three-way judgment, surplus signals, cost of saving |
 
 ---
 
@@ -1358,6 +1376,24 @@ LaVision（德国哥廷根）在光学诊断领域有悠久传承，产品涵盖
 | 412 | [单相机还是双相机：稀疏纹理、标定成本与立体匹配风险](articles/xtdic-smallcomp-single-vs-stereo.md#chinese-version) | 结构简单、成本低、二维标定板、立体匹配风险、面内为主 |
 | 413 | [微小特征与散斑：500 万像素、亚像素算法、喷涂与光刻](articles/xtdic-smallcomp-resolution-speckle.md#chinese-version) | 高分辨率、焊点微型梁、亚像素、喷涂光刻、同轴照明 |
 | 414 | [什么时候不必上远心单相机 DIC：大尺寸、明显离面与配置过剩判断](articles/xtdic-smallcomp-when-not-needed.md#chinese-version) | 大尺寸、明显离面、单点应变、景深条件、配置过剩 |
+| 415 | [2D 的边界、3D 的补位：一套 DIC 方案为什么常从三维问起](articles/xtdic-2d3d-overview.md#chinese-version) | 边界、六类行业需求、2D 的场地、3D 的补位、源文问答 |
+| 416 | [平面假设一破：离面位移如何把 2D-DIC 的结果带偏](articles/xtdic-2d3d-planar-limit.md#chinese-version) | 平面前提、离面位移五来源、透视误差、误差放大、缺失分量 |
+| 417 | [交棒点在哪：同一试验里 2D 与 3D 的结果怎么对比与衔接](articles/xtdic-2d3d-handoff.md#chinese-version) | 两套数据、面内量比对、升级时机、口径统一、对不上的原因 |
+| 418 | [谁在把 3D-DIC 往主流推：航空、汽车、土木与材料的需求清单](articles/xtdic-2d3d-industry-demand.md#chinese-version) | 航空极端工况、汽车刚度碰撞、土木模型、材料测试、指标翻译 |
+| 419 | [仿真要拿什么校：全场三维变形数据如何验证与修正有限元模型](articles/xtdic-2d3d-cae-validation.md#chinese-version) | 误差来源、位移应变对标、失效点、边界与材料参数、验证闭环 |
+| 420 | [什么时候不必上 3D-DIC：平面假设成立时 2D 更省事](articles/xtdic-2d3d-when-not-needed.md#chinese-version) | 对象判断、单相机够用、立体成本、预算与周期、三条判定 |
+| 421 | [一台相机也能干正事：2D-DIC 的四项优势与三类场景](articles/xtdic-2dadv-overview.md#chinese-version) | 面内量、四项优势、薄膜、高速平面、前提条件 |
+| 422 | [单相机、单标定：2D-DIC 的成本账与部署节奏](articles/xtdic-2dadv-cost-setup.md#chinese-version) | 系统组成、硬件投入、标定简单、处理轻量、培训、省与代价 |
+| 423 | [薄膜、PCB、焊点与生物切片：面内测量的四个落点](articles/xtdic-2dadv-inplane-cases.md#chinese-version) | 薄膜试验、电路板应变、焊点疲劳、组织拉伸、布置要点 |
+| 424 | [数千到数万帧：弹道冲击与微秒断裂为什么偏爱单相机](articles/xtdic-2dadv-highspeed-planar.md#chinese-version) | 高速需求、单相机省同步、弹道冲击、微秒断裂、面内模态 |
+| 425 | [远距离、大面积：2D-DIC 作为低门槛入口的现实意义](articles/xtdic-2dadv-farfield-entry.md#chinese-version) | 大尺度难处、桥梁面板、叶片局部、远距离布置、教学起步、限制 |
+| 426 | [2D-DIC 的误差红线：离面超过 1%、光轴没正对就别硬撑](articles/xtdic-2dadv-error-redline.md#chinese-version) | 离面与物距、光轴偏斜、光照散斑、三重失守、自查、两条出路 |
+| 427 | [从平面到空间：3D-DIC 成为主流的内部逻辑与外部条件](articles/xtdic-3dmain-overview.md#chinese-version) | 三维变形、离面五来源、三条误差链、3D 输出、硬件软件成熟 |
+| 428 | [透视误差与误差放大：离面位移 W 和物距 Z 怎么算这笔账](articles/xtdic-3dmain-perspective-error.md#chinese-version) | 投影几何、透视误差来历、W 与 Z 比例、应变失真、缺项影响 |
+| 429 | [多测了什么：三维位移场与六分量应变张量](articles/xtdic-3dmain-true-3d-tensor.md#chinese-version) | 立体坐标、U V W、六分量、体积应变、曲面件、回弹 |
+| 430 | [屈曲、冲击、振动、生物力学：三维变形绕不开的几类场景](articles/xtdic-3dmain-harsh-scenes.md#chinese-version) | 薄壁、屈曲模态、冲击历程、全模态、关节软组织、遮挡鲁棒 |
+| 431 | [硬件降价、算法变稳：3D-DIC 普及的外部条件](articles/xtdic-3dmain-cost-maturity.md#chinese-version) | 相机性能价格、并行算力、同步与标定、软件自动化、亚像素补偿 |
+| 432 | [什么时候不用 3D-DIC：单点够用、平面试验与配置过剩](articles/xtdic-3dmain-when-not-needed.md#chinese-version) | 单点够用、平面试验、预算培训、三条判断、过剩表现、省错代价 |
 
 ---
 
