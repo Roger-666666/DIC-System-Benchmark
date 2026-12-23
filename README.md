@@ -657,6 +657,24 @@ If you have calibration data, application case studies, or corrected specificati
 | 394 | [Peak, trough or any phase: what fixed-phase triggering gives you](articles/xtdic-fatigue-phase-trigger.md#english-version) | Fixed-phase trigger, stereo sync, load waveform phase, phase consistency |
 | 395 | [Managing data across hundreds of thousands of cycles: industrial cameras and phase sampling](articles/xtdic-fatigue-data-volume.md#english-version) | Data volume, industrial cameras, phase sampling, storage and compute, long tests |
 | 396 | [When a phase-locked loop is not needed in fatigue DIC: short low-cycle tests, monotonic loading and excess configuration](articles/xtdic-fatigue-pll-when-not-needed.md#english-version) | Short low-cycle, monotonic loading, final values, excess configuration |
+| 397 | [Open or closed: how DIC covers both rotor wind tunnel sections](articles/xtdic-ocrotor-overview.md#english-version) | Two sections, four data types, four accuracy factors, calibration reuse, source Q&A |
+| 398 | [Free jet versus closed return: where the interference mechanisms differ](articles/xtdic-ocrotor-open-vs-closed.md#english-version) | Free jet, blockage and boundary layer, closed return, turbulence, induced upwash |
+| 399 | [Flap, lead-lag and torsion: what each rotor angle reveals](articles/xtdic-ocrotor-blades-angles.md#english-version) | Amplitude and phase, flap resonance, lead-lag instability, twist and angle of attack, deformation maps |
+| 400 | [Speckle and tracking on thin flexible blades: containing peel, blur and drop-out](articles/xtdic-ocrotor-speckle-tracking.md#english-version) | Bonded gauge stiffness, speckle adhesion, motion blur, robust matching, repeated sampling |
+| 401 | [Extrinsic reuse and condition switching: less fuss between open and closed sections](articles/xtdic-ocrotor-calib-reuse.md#english-version) | Calibration accuracy, field coverage, far-field decay, reuse premise, optical shielding |
+| 402 | [When DIC is not needed for rotor wind tunnel tests: single-point sensing and excess configuration](articles/xtdic-ocrotor-when-not-needed.md#english-version) | Single steady collective, encoder or balance, low speed, excess configuration |
+| 403 | [Three-axis attitude and wing deformation in the fixed-wing wind tunnel](articles/xtdic-fixedwing-overview.md#english-version) | Hardware set, dual heads, batch sampling, five-step solving, five outputs, source Q&A |
+| 404 | [Top plus side-wall heads: occlusion, millisecond sync and three-axis solving](articles/xtdic-fixedwing-dual-head.md#english-version) | Single-view occlusion, head roles, phase-shift trigger, attitude sync, 3D matrix |
+| 405 | [One attitude, several frames: how fixed-point sampling filters tunnel gusts](articles/xtdic-fixedwing-batch-sampling.md#english-version) | Attitude steps, multi-frame capture, random error filtering, repeatability, steady versus dynamic |
+| 406 | [Pulsed strobe and high frame rate: freezing trim without tunnel stray light](articles/xtdic-fixedwing-strobe-light.md#english-version) | High frame rate, fixed-focus lens, pulsed strobe, brightness uniformity, exposure |
+| 407 | [From cross-scale target to the tunnel frame: calibration, plate and marker reconstruction](articles/xtdic-fixedwing-coordinate-chain.md#english-version) | Intrinsics and extrinsics, cross target, conversion plate, markers, disparity reconstruction |
+| 408 | [When a dual-head DIC setup is not needed for fixed-wing tunnel tests](articles/xtdic-fixedwing-when-not-needed.md#english-version) | Single axis, quasi-static, balance or encoder enough, low speed, excess configuration |
+| 409 | [Small complex specimens in compression: how single-camera telecentric DIC handles deformation](articles/xtdic-smallcomp-overview.md#english-version) | Perspective effect, height steps, constant magnification, single versus stereo, resolution, speckle |
+| 410 | [Out-of-plane motion and height steps: how perspective biases in-plane strain](articles/xtdic-smallcomp-perspective.md#english-version) | Near-large far-small, Z motion, apparent shift, steps and holes, local scale mismatch |
+| 411 | [Constant magnification: how a telecentric lens unifies scale across the field](articles/xtdic-smallcomp-telecentric.md#english-version) | Parallel chief rays, scale versus working distance, depth of field, height regions, unified scale |
+| 412 | [Single camera or stereo: sparse texture, calibration cost and matching risk](articles/xtdic-smallcomp-single-vs-stereo.md#english-version) | Simple setup, low cost, 2D target, stereo matching risk, in-plane and small out-of-plane |
+| 413 | [Tiny features and speckle: 5 million pixels, sub-pixel algorithms, spray and lithography](articles/xtdic-smallcomp-resolution-speckle.md#english-version) | High resolution, solder joints and micro beams, sub-pixel, spray and lithography, coaxial lighting |
+| 414 | [When not to use telecentric single-camera DIC: large parts, clear out-of-plane motion and surplus setups](articles/xtdic-smallcomp-when-not-needed.md#english-version) | Large parts, clear out-of-plane, single-point gauge, depth of field, excess configuration |
 
 ---
 
@@ -1322,6 +1340,24 @@ LaVision（德国哥廷根）在光学诊断领域有悠久传承，产品涵盖
 | 394 | [波峰、波谷还是任意相位：固定相位触发能拿到什么](articles/xtdic-fatigue-phase-trigger.md#chinese-version) | 固定相位点触发、双目同步、载荷波形相位、相位一致性 |
 | 395 | [数十万次循环的数据怎么管：普通工业相机与按相位抽帧](articles/xtdic-fatigue-data-volume.md#chinese-version) | 数据体量、普通工业相机、按相位抽帧、存储计算、长时程执行 |
 | 396 | [什么时候不必上锁相环做疲劳 DIC：短时低周、单调加载与配置过剩判断](articles/xtdic-fatigue-pll-when-not-needed.md#chinese-version) | 短时低周、单调加载、只看终值、配置过剩 |
+| 397 | [开口还是闭口：旋翼风洞 DIC 测量怎么兼顾两类试验段](articles/xtdic-ocrotor-overview.md#chinese-version) | 两类试验段、四类数据、四类精度因素、标定复用、源文问答 |
+| 398 | [自由射流与封闭回流：开口、闭口风洞的干扰机理差在哪](articles/xtdic-ocrotor-open-vs-closed.md#chinese-version) | 自由射流、阻塞与边界层、封闭回流、湍流度、诱导上洗 |
+| 399 | [挥舞、摆振、扭转：旋翼三个角度各自反映什么](articles/xtdic-ocrotor-blades-angles.md#chinese-version) | 幅值与相位、挥舞共振、摆振失稳、扭转与动攻角、形变云图 |
+| 400 | [薄壁柔性桨叶的散斑与跟踪：掉斑、模糊与丢点怎么压](articles/xtdic-ocrotor-speckle-tracking.md#chinese-version) | 接触附加刚度、散斑附着、运动模糊、鲁棒匹配、重复采样 |
+| 401 | [外参复用与工况切换：开口、闭口之间怎么少折腾](articles/xtdic-ocrotor-calib-reuse.md#chinese-version) | 标定精度、视场覆盖、远场衰减、复用前提、光学屏蔽 |
+| 402 | [什么时候不必上 DIC 测旋翼风洞：单点传感够用与配置过剩判断](articles/xtdic-ocrotor-when-not-needed.md#chinese-version) | 单一稳态总距、编码器或天平、低转速、配置过剩 |
+| 403 | [固定翼风洞里的三轴姿态与翼面变形：双测头 DIC 怎么测](articles/xtdic-fixedwing-overview.md#chinese-version) | 硬件组合、双测头、批量采样、五步解算、五类输出、源文问答 |
+| 404 | [顶部加侧壁两个测头：遮挡盲区、毫秒同步与三轴解算](articles/xtdic-fixedwing-dual-head.md#chinese-version) | 单视角遮挡、双测头分工、相移触发、姿态同步、三维矩阵 |
+| 405 | [一个姿态采多帧：定点批量采样怎么滤掉微气流扰动](articles/xtdic-fixedwing-batch-sampling.md#chinese-version) | 姿态步进、多帧采集、随机误差过滤、重复性、稳态与动态 |
+| 406 | [脉冲频闪与高帧频：怎么冻结姿态微调又不被杂光干扰](articles/xtdic-fixedwing-strobe-light.md#chinese-version) | 高帧频、定焦镜头、脉冲频闪、亮度均匀、曝光 |
+| 407 | [从十字标尺到风洞坐标系：标定、转换板与标记点重构链路](articles/xtdic-fixedwing-coordinate-chain.md#chinese-version) | 内外参、十字标尺、转换板、标记点、视差重构 |
+| 408 | [什么时候不必上双测头 DIC 测固定翼风洞：单视角、准静态与配置过剩判断](articles/xtdic-fixedwing-when-not-needed.md#chinese-version) | 只要单轴、准静态、天平或编码器够用、低速、配置过剩 |
+| 409 | [小尺寸复杂试样压缩：单相机远心 DIC 怎么破解变形监测](articles/xtdic-smallcomp-overview.md#chinese-version) | 透视效应、高度差、恒定倍率、单相机对比、分辨率、散斑 |
+| 410 | [离面位移与台阶高度：透视效应怎么把平面应变带偏](articles/xtdic-smallcomp-perspective.md#chinese-version) | 近大远小、Z 向运动、表观偏移、台阶孔洞、局部倍率不一致 |
+| 411 | [恒定放大倍率：远心镜头怎么在整个视场统一尺度](articles/xtdic-smallcomp-telecentric.md#chinese-version) | 平行主光线、倍率与工作距离、景深、高度区域、统一尺度 |
+| 412 | [单相机还是双相机：稀疏纹理、标定成本与立体匹配风险](articles/xtdic-smallcomp-single-vs-stereo.md#chinese-version) | 结构简单、成本低、二维标定板、立体匹配风险、面内为主 |
+| 413 | [微小特征与散斑：500 万像素、亚像素算法、喷涂与光刻](articles/xtdic-smallcomp-resolution-speckle.md#chinese-version) | 高分辨率、焊点微型梁、亚像素、喷涂光刻、同轴照明 |
+| 414 | [什么时候不必上远心单相机 DIC：大尺寸、明显离面与配置过剩判断](articles/xtdic-smallcomp-when-not-needed.md#chinese-version) | 大尺寸、明显离面、单点应变、景深条件、配置过剩 |
 
 ---
 
