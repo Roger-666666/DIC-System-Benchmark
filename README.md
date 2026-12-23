@@ -639,6 +639,24 @@ If you have calibration data, application case studies, or corrected specificati
 | 376 | [Too fast to see: phase-locked derating and same-phase triggering for propellers](articles/xtdic-tunnel-pll-derotation.md#english-version) | Top view, low exposure, frequency reading, first-frame phase lock, coupled shaking |
 | 377 | [Markers or speckle: what solves attitude angles, what captures deformation, and how to pair them](articles/xtdic-tunnel-marker-vs-speckle.md#english-version) | Mechanism difference, use and accuracy, combined workflow, camera expansion and cascade |
 | 378 | [When DIC is not needed for tunnel attitude angles: single-axis inertial units and over-configuration](articles/xtdic-tunnel-attitude-when-not-needed.md#english-version) | Single-axis angle, quasi-static incidence, existing encoders and balance, excess configuration |
+| 379 | [DIC behind glass in water: keeping accuracy through layered media refraction](articles/xtdic-water-glass-overview.md#english-version) | Four difficulties, three conditions, same-medium calibration, waterproof speckle, excess check |
+| 380 | [Air, glass, water: how three-layer refraction rewrites the imaging scale](articles/xtdic-water-refraction-glass.md#english-version) | Index mismatch, scale change, target in water, glass flatness and thickness, pressure flex |
+| 381 | [Water eats light and reflects it: lighting, glare and exposure through glass](articles/xtdic-water-light-attenuation.md#english-version) | Absorption and scattering, external strobe, incidence angle, glare masking speckle, smear |
+| 382 | [Water moves, the specimen moves: steadying disturbance and waterproof speckle](articles/xtdic-water-disturbance-speckle.md#english-version) | Water flow, local index shift, image jitter, waterproof speckle, soak pre-test |
+| 383 | [The window account in a pressure chamber: glass flex and external cameras](articles/xtdic-water-pressure-window.md#english-version) | External cameras, chamber and window flex, pressure path change, glass choice, pressure rating |
+| 384 | [When through-glass DIC is not needed for underwater tests: direct access, final values and over-configuration](articles/xtdic-water-when-not-needed.md#english-version) | Dry direct access, single-point gauge, final size, excess configuration and cost |
+| 385 | [High-speed DIC dynamic measurement: capturing strain fields in microseconds](articles/xtdic-hs-dynamic-overview.md#english-version) | Four challenges, GPU, calibration, compensation, performance figures, four applications |
+| 386 | [Motion blur and twin-camera sync under microsecond exposure: two hard barriers in high-speed imaging](articles/xtdic-hs-blur-sync.md#english-version) | Motion blur and tearing, speckle loss, camera rate mismatch, trigger delay, 3D sync |
+| 387 | [TB-scale image streams and GPU parallelism: how massive high-speed data gets processed](articles/xtdic-hs-data-gpu.md#english-version) | TB-scale streams, parallel computing, GPU 500 fps, deep-learning tracking above 90 percent |
+| 388 | [Calibrate first, then talk accuracy: calibration, fixed reference points and adaptive compensation](articles/xtdic-hs-calibration-compensation.md#english-version) | Intrinsics, extrinsics, distortion, static and dynamic calibration, fixed references, adaptive compensation |
+| 389 | [Shock waves, debris and blast flash: field protection and lighting for high-speed DIC](articles/xtdic-hs-extreme-protection.md#english-version) | Shielded enclosure, multispectral filters, quick-release lens, debris occlusion, blast flash |
+| 390 | [When high-speed DIC is not needed: quasi-static tests, low frame rates and downgrade decisions](articles/xtdic-hs-when-not-needed.md#english-version) | Quasi-static tests, single point, ordinary frame rate, final values, downgrade checklist |
+| 391 | [DIC in long-duration high-cycle fatigue tests: how the phase-locked loop works](articles/xtdic-fatigue-pll-overview.md#english-version) | PLL principle, closed-loop phase tracking, high versus low cycle, industrial cameras, long runs |
+| 392 | [How an external reference signal locks camera triggering: frequency and phase tracking in a phase-locked loop](articles/xtdic-fatigue-pll-principle.md#english-version) | External reference, frequency and phase tracking, live frequency reading, loop comparison, phase creep |
+| 393 | [High-cycle versus low-cycle fatigue: when continuous imaging stops being enough](articles/xtdic-fatigue-highcycle-lowcycle.md#english-version) | Short low-cycle continuous capture, high-cycle storage and compute, engineering universality |
+| 394 | [Peak, trough or any phase: what fixed-phase triggering gives you](articles/xtdic-fatigue-phase-trigger.md#english-version) | Fixed-phase trigger, stereo sync, load waveform phase, phase consistency |
+| 395 | [Managing data across hundreds of thousands of cycles: industrial cameras and phase sampling](articles/xtdic-fatigue-data-volume.md#english-version) | Data volume, industrial cameras, phase sampling, storage and compute, long tests |
+| 396 | [When a phase-locked loop is not needed in fatigue DIC: short low-cycle tests, monotonic loading and excess configuration](articles/xtdic-fatigue-pll-when-not-needed.md#english-version) | Short low-cycle, monotonic loading, final values, excess configuration |
 
 ---
 
@@ -1286,6 +1304,24 @@ LaVision（德国哥廷根）在光学诊断领域有悠久传承，产品涵盖
 | 376 | [螺旋桨转得太快看不清：锁相环降频拍摄与同相位触发](articles/xtdic-tunnel-pll-derotation.md#chinese-version) | 高空俯视、低曝光、读取运动频率、锁定首帧相位、强晃动耦合 |
 | 377 | [标记点还是散斑：姿态角解算与全场变形各用什么、怎么搭配](articles/xtdic-tunnel-marker-vs-speckle.md#chinese-version) | 机理差异、用途与精度、组合用法、多台相机扩展与级联 |
 | 378 | [什么时候不必上 DIC 测风洞姿态角：单点惯导够用与配置过剩判断](articles/xtdic-tunnel-attitude-when-not-needed.md#chinese-version) | 只要单轴角度、准静态攻角、已有编码器与天平、配置过剩 |
+| 379 | [水下与隔玻璃环境做 DIC：多层介质折射下的精度怎么保住](articles/xtdic-water-glass-overview.md#chinese-version) | 四类难点、三类工况、同介质标定、防水散斑、配置过剩判断 |
+| 380 | [空气—玻璃—水：三层介质折射怎么改写成像比例](articles/xtdic-water-refraction-glass.md#chinese-version) | 折射率差异、成像比例、标定板入水、玻璃平行度与厚度、压力形变 |
+| 381 | [水体吃光又反光：隔玻璃补光、镜面反射与曝光时间怎么定](articles/xtdic-water-light-attenuation.md#chinese-version) | 吸收散射、外部频闪、入射角规避反光、反光掩盖散斑、运动拖影 |
+| 382 | [水在动、试样也在动：介质扰动与防水散斑怎么稳住](articles/xtdic-water-disturbance-speckle.md#chinese-version) | 水体流动、局部折射率变化、图像抖动、防水耐浸泡散斑、浸泡预试验 |
+| 383 | [高压密闭舱的窗口账：玻璃受压形变与相机外置布置](articles/xtdic-water-pressure-window.md#chinese-version) | 相机全外置、腔体与窗口微形变、压力光路影响、玻璃选型与承压评估 |
+| 384 | [什么时候不必上隔玻璃 DIC 做水下测量：能直接测、只要终值与配置过剩判断](articles/xtdic-water-when-not-needed.md#chinese-version) | 干燥环境直接测、单点应变片、终态尺寸、配置过剩与不划算 |
+| 385 | [高速 DIC 动态测量：微秒级应变场怎么被抓住](articles/xtdic-hs-dynamic-overview.md#chinese-version) | 四大挑战、亚像素与 GPU、校准与补偿、性能数字、四类应用 |
+| 386 | [微秒曝光下的运动模糊与双相机同步：高速成像的两道硬坎](articles/xtdic-hs-blur-sync.md#chinese-version) | 运动模糊与撕裂、散斑丢失、双相机帧率差、触发延迟、三维同步 |
+| 387 | [TB 级图像流与 GPU 并行：海量高速数据怎么算得过来](articles/xtdic-hs-data-gpu.md#chinese-version) | TB 级图像流、并行计算、GPU 500 帧/秒、深度学习辅助追踪 >90% |
+| 388 | [先校准再谈精度：高速 DIC 的标定、固定参考点与自适应运动补偿](articles/xtdic-hs-calibration-compensation.md#chinese-version) | 内参外参畸变、动静态校准、固定参考点、自适应运动补偿、冲击载荷 |
+| 389 | [冲击波、碎屑与爆炸闪光：高速 DIC 的现场防护与照明](articles/xtdic-hs-extreme-protection.md#chinese-version) | 电磁屏蔽机箱、多光谱滤光片、镜头快拆、碎屑遮挡、爆炸闪光 |
+| 390 | [什么时候不必上高速 DIC：准静态、低帧率与降档配置判断](articles/xtdic-hs-when-not-needed.md#chinese-version) | 准静态、单点足够、普通帧率、只看终值、降档配置 |
+| 391 | [长周期高周疲劳试验里的 DIC：锁相环模块怎么用](articles/xtdic-fatigue-pll-overview.md#chinese-version) | PLL 定义、闭环相位跟踪三步、高周低周、普通工业相机、数十万循环 |
+| 392 | [外部参考信号怎么锁住相机触发：锁相环的频率与相位跟踪](articles/xtdic-fatigue-pll-principle.md#chinese-version) | 外部参考信号、频率相位跟踪、软件读频率、闭环比对、相位爬行 |
+| 393 | [高周与低周疲劳的测量分岔：连续拍摄什么时候不够用](articles/xtdic-fatigue-highcycle-lowcycle.md#chinese-version) | 短时低周连续拍、高周长时程存储计算、工程通用性、试验执行 |
+| 394 | [波峰、波谷还是任意相位：固定相位触发能拿到什么](articles/xtdic-fatigue-phase-trigger.md#chinese-version) | 固定相位点触发、双目同步、载荷波形相位、相位一致性 |
+| 395 | [数十万次循环的数据怎么管：普通工业相机与按相位抽帧](articles/xtdic-fatigue-data-volume.md#chinese-version) | 数据体量、普通工业相机、按相位抽帧、存储计算、长时程执行 |
+| 396 | [什么时候不必上锁相环做疲劳 DIC：短时低周、单调加载与配置过剩判断](articles/xtdic-fatigue-pll-when-not-needed.md#chinese-version) | 短时低周、单调加载、只看终值、配置过剩 |
 
 ---
 
