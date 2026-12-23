@@ -693,6 +693,24 @@ If you have calibration data, application case studies, or corrected specificati
 | 430 | [Buckling, impact, vibration, biomechanics: scenes where three-dimensional deformation is unavoidable](articles/xtdic-3dmain-harsh-scenes.md#english-version) | Thin walls, buckling modes, impact history, full modal, joints and tissue, occlusion robustness |
 | 431 | [Lower hardware prices, steadier algorithms: external conditions behind 3D-DIC adoption](articles/xtdic-3dmain-cost-maturity.md#english-version) | Camera performance and price, parallel computing, sync and calibration, software automation, sub-pixel |
 | 432 | [When not to use 3D-DIC: single points, planar tests and over-configuration](articles/xtdic-3dmain-when-not-needed.md#english-version) | Single-point cases, planar tests, budget and training, three-way judgment, surplus signals, cost of saving |
+| 433 | [Why composite testing is moving away from strain gauges and extensometers: the measurement case for localized damage](articles/xtdic-comp-overview.md#english-version) | Localized damage, extensometer average, gauge points, non-contact full field, virtual gauge, boundaries |
+| 434 | [Three weak spots in laminates: how delamination, interface failure and fibre fracture become visible](articles/xtdic-comp-laminate.md#english-version) | Ply structure, delamination, interface failure, fibre fracture, contour tracking, surface limits |
+| 435 | [Virtual extensometer: how DIC matches standard tension and average strain definitions](articles/xtdic-comp-virtual-ext.md#english-version) | Gauge-length average, virtual extensometer, contact comparison, standard tension, reporting |
+| 436 | [Hole edges, notches and crack tips: capturing peak strain at composite stress concentrations](articles/xtdic-comp-notch.md#english-version) | Hole edge, notch root, crack tip, local refinement, gradient and noise, peak usage |
+| 437 | [Composites under heat and dynamic impact: how far non-contact full-field measurement reaches](articles/xtdic-comp-hotimpact.md#english-version) | High-temperature tension, dynamic impact, thermal module, high-speed capture, speckle stability |
+| 438 | [Not every composite test needs DIC: when extensometers and strain gauges still fit](articles/xtdic-comp-notalways.md#english-version) | When to skip DIC, basic modulus, fixed-point gauge, upfront cost, three-condition check |
+| 439 | [Extensometers, strain gauges and DIC: choosing among three languages of laboratory strain measurement](articles/xtdic-labsel-overview.md#english-version) | Three device roles, seven scenes, combination setup, data not interchangeable, first principle |
+| 440 | [Three strain tools by specification: points, range, specimen requirements and condition limits](articles/xtdic-labsel-params.md#english-version) | Points, range, specimen impact, conditions, efficiency, learning curve, exclusion method |
+| 441 | [Why three strain readings disagree: gauge average, single point and full field](articles/xtdic-labsel-mixuse.md#english-version) | Average versus point versus field, mismatch causes, virtual gauge alignment, report separation |
+| 442 | [Reports and quality control: how to label method, gauge length, points and DIC settings](articles/xtdic-labsel-report.md#english-version) | Mandatory labels, DIC settings, speckle and calibration QC, traceability, common issues |
+| 443 | [Equipping a comprehensive laboratory: division of work, scheduling and sharing among three tools](articles/xtdic-labsel-combo.md#english-version) | Three-tool division, scheduling, budget-first order, sharing and training, idle risk |
+| 444 | [The cost of choosing wrong: rework, invalid reports and distorted data](articles/xtdic-labsel-misselect.md#english-version) | Four mismatches, rework, invalid reports, contact damage, pitfall checklist |
+| 445 | [Where three data sets on one specimen diverge: selection boundaries from measurement principles](articles/xtdic-selapp-overview.md#english-version) | Three principles, coverage zones, boundaries, data differences not faults, three-step selection |
+| 446 | [Routine metal tension, elastic modulus and yield strength: why standard tests still choose the extensometer](articles/xtdic-selapp-standard.md#english-version) | Traceable average, modulus and yield, clamping limits, fracture release, virtual gauge supplement |
+| 447 | [Key points, hole edges and long-term fatigue: where strain gauges win and where they stop](articles/xtdic-selapp-point.md#english-version) | Small size, tight space, multi-point sync, long-term fatigue, bonding and glue-layer effects |
+| 448 | [Composites, heterogeneous materials and large deformation: where full-field strain data fits](articles/xtdic-selapp-fullfield.md#english-version) | Anisotropy, heterogeneous damage, crack growth, large deformation, non-contact, millions of points |
+| 449 | [Dynamic impact, high-speed loading and high and low temperature: conditions selection often overlooks](articles/xtdic-selapp-dynamic.md#english-version) | Impact, high-speed loading, vibration, high and low temperature, sync capture, added mass |
+| 450 | [Selection workflow review: define the data first, then the device](articles/xtdic-selapp-workflow.md#english-version) | Five questions, data definition first, common mistakes, decision flow and review list |
 
 ---
 
@@ -1394,6 +1412,24 @@ LaVision（德国哥廷根）在光学诊断领域有悠久传承，产品涵盖
 | 430 | [屈曲、冲击、振动、生物力学：三维变形绕不开的几类场景](articles/xtdic-3dmain-harsh-scenes.md#chinese-version) | 薄壁、屈曲模态、冲击历程、全模态、关节软组织、遮挡鲁棒 |
 | 431 | [硬件降价、算法变稳：3D-DIC 普及的外部条件](articles/xtdic-3dmain-cost-maturity.md#chinese-version) | 相机性能价格、并行算力、同步与标定、软件自动化、亚像素补偿 |
 | 432 | [什么时候不用 3D-DIC：单点够用、平面试验与配置过剩](articles/xtdic-3dmain-when-not-needed.md#chinese-version) | 单点够用、平面试验、预算培训、三条判断、过剩表现、省错代价 |
+| 433 | [复合材料测试为什么换掉应变片和引伸计：一笔损伤局部化的测量账](articles/xtdic-comp-overview.md#chinese-version) | 损伤局部化、引伸计平均、应变片单点、非接触全场、虚拟引伸计、边界 |
+| 434 | [层合板的三处软肋：分层、界面失效与纤维断裂怎么被看见](articles/xtdic-comp-laminate.md#chinese-version) | 铺层结构、分层、界面失效、纤维断裂、云图追踪、表面局限 |
+| 435 | [虚拟引伸计：DIC 怎么对上标准拉伸与平均应变的口径](articles/xtdic-comp-virtual-ext.md#chinese-version) | 标距平均、虚拟引伸计、接触式口径差、标准拉伸、报告标注 |
+| 436 | [孔边、缺口与裂纹尖端：复材应力集中区的峰值应变怎么抓](articles/xtdic-comp-notch.md#chinese-version) | 孔边、缺口根部、裂纹尖端、局部加密、梯度与噪声、峰值用途 |
+| 437 | [高温与动态冲击下的复材：非接触全场测量能覆盖到哪](articles/xtdic-comp-hotimpact.md#chinese-version) | 高温拉伸、动态冲击、温度模块、高速采集、散斑稳定性 |
+| 438 | [不是所有复材试验都要上 DIC：什么时候引伸计和应变片仍更合适](articles/xtdic-comp-notalways.md#chinese-version) | 何时不必上 DIC、基础模量、固定点位、前期成本、三条判定 |
+| 439 | [引伸计、应变片、DIC：实验室应变测量的三套语言怎么选](articles/xtdic-labsel-overview.md#chinese-version) | 三设备定位、七类场景、组合配置、数据不可混用、选型第一原则 |
+| 440 | [三类设备参数对照：测点数量、量程、试样要求与工况边界](articles/xtdic-labsel-params.md#chinese-version) | 测点数量、量程、试样影响、工况、效率、学习成本、排除法 |
+| 441 | [三套数据为什么对不上：标距平均、单点与全场的口径差](articles/xtdic-labsel-mixuse.md#chinese-version) | 平均单点全场、对不上原因、虚拟标距对齐、报告分开写 |
+| 442 | [报告与质控：测量方式、标距、测点与 DIC 参数怎么标注](articles/xtdic-labsel-report.md#chinese-version) | 必标项、DIC 参数、散斑与标定质控、复核追溯、常见问题 |
+| 443 | [综合实验室怎么配：三件套的分工、排期与共享](articles/xtdic-labsel-combo.md#chinese-version) | 三件套分工、排期、预算先后顺序、共享培训、闲置风险 |
+| 444 | [选型选错的代价：返工、报告失效与数据失真](articles/xtdic-labsel-misselect.md#chinese-version) | 四种错配、返工、报告失效、接触损伤、避坑清单 |
+| 445 | [同一试样三套数据差在哪：从测量原理看适用边界](articles/xtdic-selapp-overview.md#chinese-version) | 三种原理、覆盖区域、适用边界、数据差异非故障、选型三步 |
+| 446 | [金属常规拉伸、弹性模量与屈服强度：标准化测试为何仍选引伸计](articles/xtdic-selapp-standard.md#chinese-version) | 可溯源平均、模量屈服、夹持边界、断裂脱离、虚拟标距补充 |
+| 447 | [关键点、孔边与长期疲劳：应变片的点位优势与边界](articles/xtdic-selapp-point.md#chinese-version) | 小巧灵活、狭小空间、多点同步、长期疲劳、贴片与胶层影响 |
+| 448 | [复材、非均质材料与大变形：全场应变数据的适用位置](articles/xtdic-selapp-fullfield.md#chinese-version) | 各向异性、非均质损伤、裂纹扩展、大变形、非接触、百万级测点 |
+| 449 | [动态冲击、高速加载与高低温：选型时最容易被忽略的工况](articles/xtdic-selapp-dynamic.md#chinese-version) | 冲击、高速加载、振动、高低温、同步采集、附加质量 |
+| 450 | [选型流程复盘：先定数据定义，再定设备](articles/xtdic-selapp-workflow.md#chinese-version) | 五个问题、先定数据定义、常见误区、决策流程与复盘清单 |
 
 ---
 
